@@ -8,7 +8,7 @@ brushes work, and which keys they use.
 In the 3D Viewport, move the mouse over the viewport and press **N**. Open the **Magic Fit** tab. It's there in every
 mode (Object Mode, Edit Mode, Weight Paint Mode...).
 
-![The Magic Fit tab of the sidebar: Weights, Body Fit and Customize+](images/sidebar.png)
+![The Magic Fit tab of the sidebar, one picture per tab: Weights, Body Fit, Auto Resize, Line Up, Mesh Repair and Customize+](images/sidebar.png)
 
 ## The tabs
 
