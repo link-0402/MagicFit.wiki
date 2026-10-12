@@ -1,6 +1,7 @@
 # Weight Transfer
 
 **Weight Transfer** copies the body's [weights](Glossary#weights) onto clothing, so it moves with the body.
+The weight transfer logic is originally based on Robust Weight Transfer, but various optimizations have been made, with some being specific to FFXIV skeletons.
 
 ![Weight Transfer panel](images/weight-transfer/panel.png)
 
@@ -27,5 +28,3 @@ Fix details afterwards with the [Weight Brushes](Weight-Brushes). [Locked groups
 - **A thong pulls apart when the legs spread** → put it in the **Inpaint Mask**.
 - **A skirt doesn't swing** → run [Skirt and Heel Weights](Skirt-and-Heel-Weights) afterwards.
 - **Belts or flaps drift off the cloth** → use [Connect Parts](Connect-Parts).
-
-Coming from [Robust Weight Transfer](https://jinxxy.com/SentFromSpaceVR/robust-weight-transfer)? This replaces it; its matching settings are gone, and meshes are always matched in the rest pose.
