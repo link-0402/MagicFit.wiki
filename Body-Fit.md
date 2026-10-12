@@ -42,8 +42,6 @@ A brush that pushes clipping clothing out of the [body](Glossary#the-body) and p
 
 Pink marks on the body wherever a mesh you're working on is inside it ([clipping](Glossary#clipping)).
 
-![The Clipping sub-tab with pink marks](images/body-fit/clipping.png)
-
 1. Pick the **Body**, then turn on the checkbox in the **Clipping** panel header.
 2. Work as usual; the marks update live.
 
