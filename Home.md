@@ -4,7 +4,7 @@ Magic Fit is a Blender add-on for Final Fantasy XIV modders. It gets clothing, h
 It gives meshes the weights they need to move with a character, fits clothing to a body without squashing it,
 resizes outfits between body mods, lines up models from other games and repairs what porting leaves behind.
 
-These pages explain every tool step by step. They describe **version 1.1.0**.
+These pages explain every tool step by step. They describe **version 1.1.1**.
 
 ![The Magic Fit tab in Blender's sidebar](images/sidebar.png)
 

@@ -4,7 +4,7 @@
 
 A shape key is a saved alternative shape of a mesh that you can blend in with a slider (see the [Glossary](Glossary#shape-keys)).
 
-![The Auto Resize tab with From Body and To Body picked and the Resize button](images/auto-resize/panel.png)
+![The Auto Resize tab with From Body and To Body picked, the Match Sliders section, and the Subdivide for Sizes, Remove Keys and Resize buttons](images/auto-resize/panel.png)
 
 ## Before you start
 
@@ -62,7 +62,7 @@ For other sizes of a body (Medium, Large and so on), use [Sizes](#sizes) instead
 | To Shapekey | The To Body's key to fit to. Empty: the body as its keys show it. |
 | Key Name | Name of the new shape key. Empty: the To Shapekey's name, the sizes that change, the To Body's, or "Resized". With several sizes, each key is named after its size, after the Key Name. |
 | Subdivide for Sizes | Button above **Resize**. Cuts the selected meshes' faces where the body changes shape within them, before resizing. See below. |
-| Remove Resized Keys | Trash button next to **Subdivide for Sizes**. Removes every key Auto Resize made on the selected meshes, from the panel or an export, those fixed by hand too. A mesh showing one goes back to the shape it was resized from. Ctrl+Z brings them back. |
+| Remove Keys | Button next to **Subdivide for Sizes**, taking half the row. Removes every key Auto Resize made on the selected meshes, from the panel or an export, those fixed by hand too. A mesh showing one goes back to the shape it was resized from. Ctrl+Z brings them back. |
 
 ### Advanced settings
 
@@ -220,9 +220,9 @@ Clothing ripped from another game usually comes with the body it was made on. Yo
 
 **Small steps.** Large changes are done in small steps, so cloth doesn't fold where the body changes a lot in a short distance.
 
-**Bridge Creases** (8 cm) keeps clothing from sinking into creases that get deeper. A dress hanging from medium breasts keeps hanging from large ones instead of wrapping into the fold under them. Skin-tight clothing still follows the skin. It bridges in a curve.
+**Bridge Creases** (8 cm) keeps clothing from sinking into creases that get deeper. A dress hanging from medium breasts keeps hanging from large ones instead of wrapping into the fold under them. Skin-tight clothing still follows the skin. It bridges in a curve. Clothing down in a crease moves with the smoothed-over surface only from halfway up from the skin, fully at it. A corset's front and what hangs on it, lying on the breastbone at the bottom of the cleavage, stay on the breastbone instead of sinking with the surface over it, so the layers don't get pushed through each other.
 
-**Rigid Parts.** Parts smaller than 4 cm (rings, studs, buckles) move without changing shape. Parts lying on the body (piercings, the links of a chain on the skin) follow its surface like skin and grow or shrink with it, so a chain doesn't come apart between its links. Parts hanging off it, like a pendant, keep their size. Parts partly on it (a ring on a strap) move along with the body without turning.
+**Rigid Parts.** Parts smaller than 4 cm (rings, studs, buckles) move without changing shape. Parts lying on the body (piercings, the links of a chain on the skin) follow its surface like skin and grow or shrink with it, so a chain doesn't come apart between its links. Parts hanging off it, like a pendant, keep their size. Parts partly on it (a ring on a strap) move along with the body without turning. Rigid parts that touch each other count as one part when they are small together (a piercing's bar and balls). In a longer group, like a chain hanging into the cleavage, the links lying on the body follow its surface and the links touching them take that move in turn, fading over about four links, so the chain doesn't come apart between the links that lie on the body and those that don't.
 
 **Distance to the body.** The clothing keeps its distance to the body: where it clipped before, it clips about as much after.
 
