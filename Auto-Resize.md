@@ -41,6 +41,15 @@ Resizes to other sizes of the same body (chest, legs, styles) without switching 
 2. Turn on **Sizes** and click the values to resize to (**Shift-click** for several).
 3. Select the clothing and click **Resize to N Sizes**. Each size becomes its own key.
 
+### Body parts from the devkit
+
+When [Instant Edit](https://github.com/link-0402/XIV-Instant-Edit) exports a model at several sizes, the skin and piercings the model carries are exported as the devkit's own parts, put into each size the way the devkit's buttons do it. They get that size's weights and placement (Rue's waist weights, the navel piercing's spot), instead of resized copies that keep the From size's.
+
+- A part is used when it has the same number (`0.1`), material and attributes as the model's mesh and lies on it at the From size. The export's notes list each one.
+- A skin or piercing mesh with no match is resized like clothing, and the notes say so.
+- A part the devkit swaps between sizes (Chains S and L) is matched once, at the From size, and that one is used for every size.
+- The From Body's sliders (Squeeze, Squish...) must match the body in the model: use [Match Sliders](#match-sliders).
+
 ## Match Sliders
 
 Sets the From Body's sliders (Squeeze, Squish, Push-Up...) to match a body imported from a mod.
