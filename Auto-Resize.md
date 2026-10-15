@@ -41,6 +41,15 @@ Resizes to other sizes of the same body (chest, legs, styles) without switching 
 2. Turn on **Sizes** and click the values to resize to (**Shift-click** for several).
 3. Select the clothing and click **Resize to N Sizes**. Each size becomes its own key.
 
+### Shared by All Sizes
+
+With Yet Another Devkit, this box under the sizes shows what every size keeps the same:
+
+- **Squeeze, Squish, Push-Up:** one column per chest size picked (Large, also Omoi; Medium, also Teardrop; Small, also Cupcake; Small has only Squeeze). These are the From Body's own sliders, so changing them changes the Mannequin. Lavabod sizes use them too, instead of the values the devkit saved for Lavabod.
+- **Genitalia, Squish:** the legs' settings, picked like the other sizes. Pick several to make them sizes of their own.
+
+Body parts exported at a size (Torso, Waist) take these values from the From Body, whatever they're set to themselves.
+
 ### Body parts from the devkit
 
 When [Instant Edit](https://github.com/link-0402/XIV-Instant-Edit) exports a model at several sizes, the skin and piercings the model carries are exported as the devkit's own parts, put into each size the way the devkit's buttons do it. They get that size's weights and placement (Rue's waist weights, the navel piercing's spot), instead of resized copies that keep the From size's.
