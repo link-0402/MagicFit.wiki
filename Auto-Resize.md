@@ -41,6 +41,14 @@ Resizes to other sizes of the same body (chest, legs, styles) without switching 
 2. Turn on **Sizes** and click the values to resize to (**Shift-click** for several).
 3. Select the clothing and click **Resize to N Sizes**. Each size becomes its own key.
 
+### Detect From Size
+
+Not sure which size the clothing was made on? Select it with its skin and click the magnifier next to **From Body**. It reads the size from the skin the mod carries (faces with the game's skin material) and switches the From Body to it (chest size, Rue, Lavabod, Buff...). **Ctrl+Z** puts it back.
+
+- Without skin, nothing is read: pick the size yourself.
+- If two sizes fit about alike, or none fits, it says so and changes nothing.
+- **Resize** warns when the From Body's size fits the skin clearly worse than another. Resized from the wrong size, clothing comes out too big or sinks in.
+
 ### Shared by All Sizes
 
 With Yet Another Devkit, this box under the sizes shows what every size keeps the same:
@@ -75,4 +83,5 @@ Sets the From Body's sliders (Squeeze, Squish, Push-Up...) to match a body impor
 - **Resize refuses the bodies** → set **Match By** to **Shape**.
 - **Small tent over the chest on low-poly clothing** → **Subdivide for Sizes**, then resize again.
 - **Report says the bodies are far apart** → the sizes differ or the bodies aren't lined up.
+- **Report says the skin fits another size better** → [Detect From Size](#detect-from-size), then resize again.
 - **A problem box shows above Resize** → it says what's missing.
