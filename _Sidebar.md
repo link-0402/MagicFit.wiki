@@ -12,6 +12,7 @@
 - [Skirt and Heel Weights](Skirt-and-Heel-Weights)
 - [Hair Weights](Hair-Weights)
 - [Face Weights](Face-Weights)
+- [Earring Weights](Earring-Weights)
 
 **Fitting**
 - [Body Fit](Body-Fit)

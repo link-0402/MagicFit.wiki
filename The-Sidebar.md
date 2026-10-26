@@ -4,7 +4,7 @@ Hover over the 3D Viewport, press **N** and open the **Magic Fit** tab.
 
 ![The Magic Fit tab of the sidebar, one picture per tab: Weights, Body Fit, Auto Resize, Line Up, Mesh Repair and Customize+](images/sidebar.png)
 
-- **Weights:** give meshes weights ([Weight Transfer](Weight-Transfer), [Connect Parts](Connect-Parts), [Weight Brushes](Weight-Brushes), [Skirt and Heel Weights](Skirt-and-Heel-Weights), [Hair Weights](Hair-Weights), [Face Weights](Face-Weights)).
+- **Weights:** give meshes weights ([Weight Transfer](Weight-Transfer), [Connect Parts](Connect-Parts), [Weight Brushes](Weight-Brushes), [Skirt and Heel Weights](Skirt-and-Heel-Weights), [Hair Weights](Hair-Weights), [Face Weights](Face-Weights), [Earring Weights](Earring-Weights)).
 - **Body Fit:** push clothing out of the body and show clipping ([Body Fit](Body-Fit)).
 - **Auto Resize:** move an outfit to another body or size ([Auto Resize](Auto-Resize)).
 - **Line Up:** fit models and hair from other games ([Line Up](Line-Up)).
