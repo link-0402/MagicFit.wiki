@@ -16,6 +16,7 @@ Names, modifiers, weights, UVs, shape keys and materials carry over. **Restore O
 | --- | --- |
 | **Density** | How fine the new mesh is; 1.0 is about the original triangle count. |
 | **Remove Hidden Layers** | Deletes unseen under-layers. Off for lace or see-through fabric. |
+| **Preserve: Sharp Edges** | Keeps hard creases as edges, for hard-surface models. Off for cloth: the folded rims of thin closed cloth (bras, straps) are kept anyway. |
 | **Afterwards: Smooth Normals** | Runs [Smooth Normals](Normals-and-Normal-Maps). Off for hair or hand-edited normals. |
 | **Afterwards: Rebuild UVs** | Runs [Rebuild UVs](UVs-and-Textures). Off keeps the old layout. |
 | **Output: Keep Original** | Keeps the old mesh so you can restore it. |
