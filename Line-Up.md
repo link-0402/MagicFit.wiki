@@ -26,6 +26,27 @@ Then refit with [Auto Resize](Auto-Resize), [Body Fit](Body-Fit) and [Weight Tra
 - **"Left as lined up, easing would not have improved it":** on those meshes the easing step made nothing better, so they stay as lined up. Nothing to do.
 - **"Uneven patches left on ...":** those meshes still have small areas that lost their shape. Look at them before going on.
 
+## Source bodies
+
+Clothes for VRChat are made on an avatar base. When that base's body is listed, **Fit Shape** fits the clothes around it instead of around their own surface, so they keep the room they had on the body they were made for.
+
+1. Save or get the base as a .blend.
+2. In **Edit → Preferences → Add-ons → Magic Fit**, under "Line Up fits clothes from other games around the body they were made for:", click **+** and pick the file. The row shows the body Line Up found in it. Set **Mesh** only if it found the wrong one.
+3. Line up as usual, with **Fit Shape** and **Use Source Body** on.
+
+The line under **Use Source Body** names the body and file Line Up will use for the selected model. It finds the body by the model's rig: the joints have to sit where the base's sit. The report then says "shape fitted around '...'".
+
+- Shoes and gloves are not fitted by it, and a top or a bottom on its own may go without it.
+- A run takes several times as long.
+- With **Stretch Limbs** on, more rows of the mesh stay stretched than with it off.
+- **"No source body for this model":** no listed body has the model's rig. A heeled outfit needs the heeled base, and a model that was rescaled or lifted does not match.
+- **"None listed in Magic Fit's preferences":** do step 2.
+- **"Needs Fit Shape":** turn on **Fit Shape**.
+- **"Read when Line Up runs":** a listed file changed or was not read yet. Nothing to do.
+- **"Source body '...' not used: ...":** Line Up went on without it. The reason follows.
+- **"Fitted but not eased, easing would not have improved it":** those meshes keep the fit around the source body. Nothing to do.
+- **Small patches of the body show at the bust:** fix them with [Body Fit](Body-Fit).
+
 ## Hair
 
 ![The Line Up tab with Hair picked](images/line-up/hair.png)
