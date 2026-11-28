@@ -24,7 +24,7 @@ A brush that pushes clipping clothing out of the [body](Glossary#the-body) and p
 
 - **Protect an area:** hide it with **H**; hidden vertices never move.
 - **Zippers, buttons, studs:** separate parts up to 4 cm across move with the clothing they sit on and keep their shape.
-- **A mod's own skin pieces** are pushed off the body like clothing: hide them, or leave them out of Edit Mode.
+- **A mod's own skin pieces** are pushed off the body like clothing: leave their object out of Edit Mode.
 - **Shape key or pose warning:** turn on **Shape Key Edit Mode** ([shape keys](Glossary#shape-keys), [poses](Glossary#rest-pose-and-pose)).
 - **Skirt not pulled in:** raise **Max Distance** or turn off **Limit Distance**.
 
