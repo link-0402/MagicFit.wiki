@@ -18,6 +18,7 @@ New here? Read [Installation and Setup](Installation-and-Setup). Unfamiliar word
 | Weight new hair | [Hair Weights](Hair-Weights) |
 | Weight a custom face | [Face Weights](Face-Weights) |
 | Fix clipping into the body | [Body Fit](Body-Fit) |
+| Squish the skin under tight clothing | [Body Fit](Body-Fit#squish) |
 | Move an outfit to another body or size | [Auto Resize](Auto-Resize) |
 | Bring in a model or hair from another game | [Line Up](Line-Up) |
 | Preview a Customize+ template | [Customize+](Customize-Plus) |
