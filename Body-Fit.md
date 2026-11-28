@@ -1,6 +1,6 @@
 # Body Fit
 
-The **Body Fit** tab has three sub-tabs: **Fit** sculpts clothing around the body, **Move** moves parts of it, **Clipping** shows where it pokes into the body.
+The **Body Fit** tab has four sub-tabs: **Fit** sculpts clothing around the body, **Move** moves parts of it, **Slide** slides it along the body, **Clipping** shows where it pokes into the body.
 
 ## Fit
 
@@ -39,6 +39,27 @@ A brush that pushes clipping clothing out of the [body](Glossary#the-body) and p
 3. Select vertices and drag, or press **G**. **F9** sets an exact distance.
 
 - **Selection next to hidden vertices barely moves:** turn off **Fade at Hidden**.
+
+## Slide
+
+**Fit Slide** slides clothing along the body: a cup sideways off the chest, a strap off a shoulder, a waistband down. Every vertex keeps its distance from the body and the mesh keeps its shape, so layers, thickness and details stay as they are (a Shrinkwrap modifier would flatten them).
+
+1. Pick the **Body** below the tabs.
+2. In Edit Mode, click **Fit Slide** on the **Slide** sub-tab.
+3. Select what to slide. For a whole piece, hover it and press **L**. For a part of one, turn on **Proportional Editing** (**O**) so the cloth around it follows.
+4. Drag, or press **G**. **X**, **Y**, **Z**, the mouse wheel and **Esc** work as in Fit Move.
+
+| Setting | What it does |
+| --- | --- |
+| Max Distance | Parts farther from the body than this (skirts, capes) move along without following the body's shape. |
+| Fade at Hidden, Seam Distance | The same settings as Fit Move's. |
+
+- **Clothing deep inside the body slides badly:** push it out with **Fit** first.
+- **Cloth around the selection bunches up or folds:** it takes up the move. Slide less far than that cloth is wide, select more of the piece, or raise the proportional size.
+- **The selection lags behind the mouse:** loose cloth far off the body does. Keep dragging.
+- **Sliding back doesn't give the start again:** the result follows the path of the mouse. Press **Esc** while sliding, or **Ctrl Z** after.
+- **Textures stretched afterward:** even them out with [Texture Relax](Texture-Relax-and-Close-Rips).
+- **"The mesh keeps less of its shape":** that step needs SciPy, which comes with the add-on for Blender 5.2 on Windows (the same as [Weight Transfer](Weight-Transfer)). Distances from the body are still kept.
 
 ## Clipping
 
