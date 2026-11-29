@@ -23,6 +23,7 @@ New here? Read [Installation and Setup](Installation-and-Setup). Unfamiliar word
 | Bring in a model or hair from another game | [Line Up](Line-Up) |
 | Preview a Customize+ template | [Customize+](Customize-Plus) |
 | Fix stretched textures or torn seams | [Texture Relax and Close Rips](Texture-Relax-and-Close-Rips) |
+| Undo the mess edits made of a mesh's rows, seams and normals | [Restore Structure](Restore-Structure) |
 | Replace a broken mesh with a clean one | [Rebuild Mesh](Rebuild-Mesh) |
 | Fix dark spots or hard seam lines | [Normals and Normal Maps](Normals-and-Normal-Maps) |
 | Make new UVs or move a texture | [UVs and Textures](UVs-and-Textures) |

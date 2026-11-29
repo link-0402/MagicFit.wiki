@@ -22,6 +22,7 @@
 
 **Mesh Repair**
 - [Texture Relax and Close Rips](Texture-Relax-and-Close-Rips)
+- [Restore Structure](Restore-Structure)
 - [Rebuild Mesh](Rebuild-Mesh)
 - [Normals and Normal Maps](Normals-and-Normal-Maps)
 - [UVs and Textures](UVs-and-Textures)
