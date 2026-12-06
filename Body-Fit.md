@@ -94,6 +94,6 @@ Pink marks on the body wherever a mesh you're working on is inside it ([clipping
 - **Shape keys:** the squish goes into each mesh's active [shape key](Glossary#shape-keys).
 - **"Edit the body together with the clothing":** the body isn't in Edit Mode. Leave Edit Mode, select the clothing and the body, and press **Tab**. A hidden body has to be shown first.
 - **"Select the clothing to move: the body moves only with it":** only skin is selected. Selected skin never moves by itself; select the clothing.
-- **Moving back doesn't give the start again:** a second move works from the squished body and can leave a ridge at the clothing's edge. Press **Esc** while moving, or **Ctrl Z** after.
+- **Moving back:** pressed in, then moved back out by as much in a later move, the clothing and the body are exactly where they started. Squish remembers where they were while Blender runs. It starts afresh after any other edit, after a reload, and after a move that slides the clothing along the skin more than it presses. A slide moved back can leave a ridge. Press **Esc** while moving, or **Ctrl Z** after, to take a move back exactly.
 - **Skin folds at the tip of a pointed piece:** press less deep, or select less of the piece and use Proportional Editing.
 - **"The skin around doesn't bulge":** the bulge needs SciPy, which comes with the add-on for Blender 5.2 on Windows (the same as [Weight Transfer](Weight-Transfer)). The skin under the clothing still goes along.
