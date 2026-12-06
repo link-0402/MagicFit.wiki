@@ -73,21 +73,23 @@ Pink marks on the body wherever a mesh you're working on is inside it ([clipping
 
 ## Squish
 
-**Squish** moves clothing against the body and takes the skin along: the skin under the moved clothing goes in or out with it, and the skin around it bulges out by the volume that was pressed in. Pull a bikini top toward the chest and the chest squishes around it; press the top of a stocking into the thigh and the thigh bulges over it.
+**Squish** presses clothing into the body, or moves it against it, and takes the skin along: the skin under the clothing goes in or out with it, and the skin around it bulges out by the volume that was pressed in. Press a bikini top into the chest and the chest squishes around it; press the top of a stocking into the thigh and the thigh bulges over it.
 
 1. On the **Squish** sub-tab, pick the **Body**: the skin to squish. It is a field of its own, because Squish edits this mesh: pick the body the outfit is exported with, not one you only fit against.
 2. Select the clothing and click **Squish**. The clothing and the body go into Edit Mode together.
 3. Select the clothing that presses on the skin. For a whole piece, hover it and press **L**. For a part of one, turn on **Proportional Editing** (**O**) so the cloth around it follows.
-4. Drag, or press **G**. **X**, **Y**, **Z**, the mouse wheel, **F9** and **Esc** work as in Fit Move.
+4. Drag, or press **G** and move the mouse. In **Press** mode (the default), down presses the clothing in and up takes it out. In **Move** mode it moves one way, and **X**, **Y**, **Z** work as in Fit Move. The mouse wheel, **F9** and **Esc** work as in Fit Move in both.
 
 | Setting | What it does |
 | --- | --- |
+| Mode | **Press** takes each part of the clothing in along the skin under it, so a whole top or a band around a thigh goes in all around. **Move** moves the clothing one way. |
 | Bulge | How much of the volume pressed in comes out again around it. 1 keeps the body's volume, less is flatter, more exaggerates. |
 | Bulge Width | How far around the pressed skin the bulge reaches. Narrow is higher, wide is lower. |
 | Max Gap | Clothing floating farther than this over the skin takes it along less and less, and not at all at twice this. |
 | Fade at Hidden, Seam Distance | The same settings as Fit Move's. |
 
-- **Both ways:** moving the clothing away from the body takes the skin under it back out. Push only the part that presses: a whole top pushed toward the chest also pulls its back band, and the back with it, away from the body.
+- **Both ways:** moving the clothing away from the body takes the skin under it back out. In Move mode, a whole top pushed toward the chest also pulls its back band, and the back with it, away from the body: press it instead, or move only the part that presses.
+- **A high bulge:** what is pressed in all around comes out next to it. A whole top pressed in 5 mm bulges up to about 2 cm above and beside it, and pressed deeper the skin there folds. Press less deep, or lower **Bulge**.
 - **Sliding:** only the part of a move that goes into or out of the skin moves it. Clothing moved along the skin slides over it.
 - **A groove instead of a flat dent:** select only the middle line of a cup or band and turn on Proportional Editing: the press is deepest there and eases out to the edges.
 - **Protect an area:** hide skin with **H**; hidden skin never moves.
