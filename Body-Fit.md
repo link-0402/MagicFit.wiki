@@ -73,7 +73,7 @@ Pink marks on the body wherever a mesh you're working on is inside it ([clipping
 
 ## Squish
 
-**Squish** moves clothing against the body and takes the skin along: the skin under the moved clothing goes with it, and the skin around it bulges out by the volume that was pressed in. Pull a bikini top toward the chest and the chest squishes around it; press the top of a stocking into the thigh and the thigh bulges over it.
+**Squish** moves clothing against the body and takes the skin along: the skin under the moved clothing goes in or out with it, and the skin around it bulges out by the volume that was pressed in. Pull a bikini top toward the chest and the chest squishes around it; press the top of a stocking into the thigh and the thigh bulges over it.
 
 1. On the **Squish** sub-tab, pick the **Body**: the skin to squish. It is a field of its own, because Squish edits this mesh: pick the body the outfit is exported with, not one you only fit against.
 2. Select the clothing and click **Squish**. The clothing and the body go into Edit Mode together.
@@ -87,12 +87,13 @@ Pink marks on the body wherever a mesh you're working on is inside it ([clipping
 | Max Gap | Clothing floating farther than this over the skin takes it along less and less, and not at all at twice this. |
 | Fade at Hidden, Seam Distance | The same settings as Fit Move's. |
 
-- **Both ways:** moving the clothing away from the body takes the skin under it back out.
+- **Both ways:** moving the clothing away from the body takes the skin under it back out. Push only the part that presses: a whole top pushed toward the chest also pulls its back band, and the back with it, away from the body.
+- **Sliding:** only the part of a move that goes into or out of the skin moves it. Clothing moved along the skin slides over it.
 - **A groove instead of a flat dent:** select only the middle line of a cup or band and turn on Proportional Editing: the press is deepest there and eases out to the edges.
 - **Protect an area:** hide skin with **H**; hidden skin never moves.
 - **Shape keys:** the squish goes into each mesh's active [shape key](Glossary#shape-keys).
 - **"Edit the body together with the clothing":** the body isn't in Edit Mode. Leave Edit Mode, select the clothing and the body, and press **Tab**. A hidden body has to be shown first.
-- **Skin moves without the clothing:** skin vertices are selected, and selected skin moves as in Fit Move. Select only clothing.
-- **Moving back doesn't give the start again:** a second move works from the squished body. Press **Esc** while moving, or **Ctrl Z** after.
+- **"Select the clothing to move: the body moves only with it":** only skin is selected. Selected skin never moves by itself; select the clothing.
+- **Moving back doesn't give the start again:** a second move works from the squished body and can leave a ridge at the clothing's edge. Press **Esc** while moving, or **Ctrl Z** after.
 - **Skin folds at the tip of a pointed piece:** press less deep, or select less of the piece and use Proportional Editing.
 - **"The skin around doesn't bulge":** the bulge needs SciPy, which comes with the add-on for Blender 5.2 on Windows (the same as [Weight Transfer](Weight-Transfer)). The skin under the clothing still goes along.
