@@ -62,5 +62,5 @@ Then add weights with [Hair Weights](Hair-Weights).
 | Push Out | Pushes hair out where it's inside the head. |
 | Distance | How far the hair stays off the scalp. |
 
-- **Hair must stand upright and face the front;** Line Up doesn't turn it.
+- **Hair must stand upright and face the front;** Line Up doesn't turn it. Only Second Life hair, as imported, is turned to face the front ("turned -90° to face the front (a Second Life export)").
 - **Clips into shoulders or back:** fix it with [Body Fit](Body-Fit).
