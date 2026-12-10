@@ -16,11 +16,12 @@ Then refit with [Auto Resize](Auto-Resize), [Body Fit](Body-Fit) and [Weight Tra
 
 | Setting | What it does |
 | --- | --- |
-| Stretch Limbs | Stretches limbs so every joint lands on the body's. |
+| Stretch Limbs | Stretches limbs so every joint lands on the body's, and lays the model's feet on the body's feet. |
 | Fit Shape | Reshapes the model bone by bone to sit around the body. |
 
 - **"is posed: clear its pose first":** in Pose Mode, **Pose → Clear Transform → All**.
 - **"Found too few joints" / "Found no hips":** the model needs an armature or bone-named weight groups.
+- **Shoes or socks end up under or over the body's feet:** turn on **Stretch Limbs**, and give the body's feet the heel height the shoes or socks were made for before lining up. The report then says "feet laid on the body's". Shoes and boots with no foot, sock or stocking in them are placed by where the body's feet stand in them, which can be up to 1.5 cm off front to back: check them. High heels on flat feet mostly stay where their ankle joints put them: raise the body's heels first (a quarter of the way is enough). Socks, stockings and fishnets worn without shoes are placed when the body's heels are no more than half the heel pose off theirs; made for high heels, they stay on flat feet.
 - **Small gaps or clipping left:** fix them with [Body Fit](Body-Fit).
 - **"Not eased, left as lined up":** the easing step needs SciPy, which comes with the add-on for Blender 5.2 on Windows (the same as [Weight Transfer](Weight-Transfer)). The model is lined up as before.
 - **"Left as lined up, easing would not have improved it":** on those meshes the easing step made nothing better, so they stay as lined up. Nothing to do.
@@ -46,6 +47,27 @@ The line under **Use Source Body** names the body and file Line Up will use for 
 - **"Source body '...' not used: ...":** Line Up went on without it. The reason follows.
 - **"Fitted but not eased, easing would not have improved it":** those meshes keep the fit around the source body. Nothing to do.
 - **Small patches of the body show at the bust:** fix them with [Body Fit](Body-Fit).
+
+## Second Life pieces
+
+Firestorm's .dae exports have no rigging, and every piece sits at one point. Line Up first puts each piece on the Second Life body the clothes were made for, then lines that body up with yours.
+
+1. In **Edit → Preferences → Add-ons → Magic Fit**, set **Second Life Body** to the body's devkit .blend (for example the eBody devkit). The preferences show the body and feet Line Up found in it.
+2. Import the .dae, keep **Outfit** picked and set the **Body**.
+3. In Object Mode, select all the imported pieces and click **Line Up**.
+
+Turn on **Stretch Limbs**: Second Life bodies have longer arms and legs. The report lists the pieces that did not fit ("Not placed, put at the torso"): move them by hand. It leaves the export's tiny root prim as it is ("Skipped").
+
+An export doesn't record how its pieces were turned on the avatar, so some come in a quarter turn off. Line Up tries the pieces at each quarter turn and keeps the one where they fit the body clearly best. The report then says so ("turned 90° to fit the Second Life Body").
+
+Each piece is placed on its own, so pieces that belong together (skirt layers, a strap and its top) can slide apart. To keep them together, put them in place on each other by hand and join them (Ctrl+J): Line Up moves a joined object as one piece. Joining pieces you haven't moved stacks them at the export's point, and that can't fit the body.
+
+- **"Set the Second Life Body in Magic Fit's preferences to line up Second Life pieces":** do step 1.
+- **"Line up the Second Life pieces on their own, without other meshes":** select only the imported pieces.
+- **"Only root prims are selected: select the Second Life export's pieces":** a single small piece on its own can't be told from an export's root prim. Select the export's other pieces with it.
+- **"No Second Life body in ...":** the file needs a mesh bent by an armature with an mPelvis bone.
+- **Demo signs, heeled shoes and most hair stay unplaced:** they do not lie on the body's skin (heels need raised feet). Use [Hair mode](#hair) for hair.
+- **A piece lands in the wrong spot:** Line Up keeps an outfit's pieces together. A piece that fits one spot far better than any other still stays there. Demo text lies on the skin like cloth. Check every piece after Line Up and move such pieces by hand.
 
 ## Hair
 

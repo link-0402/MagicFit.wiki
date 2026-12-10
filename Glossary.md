@@ -59,3 +59,8 @@ A set of bone proportion changes from the Customize+ plugin. See [Customize+](Cu
 ## EST entry
 
 A number set in Penumbra that picks the hair skeleton a hairstyle uses. See [Hair Weights](Hair-Weights).
+
+## Game tools
+
+Penumbra (mod manager), TexTools (model and texture tool), [Instant Edit](https://github.com/link-0402/XIV-Instant-Edit)
+(game to Blender and back), Yet Another Addon (Blender importer) and Dalamud (the plugin system).

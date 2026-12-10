@@ -22,16 +22,18 @@
 5. Select all the clothing's meshes and click **Resize**.
 6. Fix what still clips with [Body Fit](Body-Fit).
 
+From Edit Mode, **Resize** works on the meshes being edited and leaves Edit Mode, so that **Ctrl+Z** can take the new key off again. A second **Ctrl+Z** returns to Edit Mode.
+
 ## Settings
 
 | Setting | What it does |
 | --- | --- |
 | Match By | How different bodies are matched. Leave on Auto. |
 | Key Name | Name of the new shape key (optional). |
-| Keep Close | Keeps tight clothing at its distance and the body covered. Leave on. |
+| Keep Close | Keeps tight clothing at its distance, the body covered, and straps hanging between two places they're held at (a bar between the cups) stretched. Leave on. |
 | Bridge Creases | Raise if clothing sinks into creases; 0 follows the skin. |
 | Subdivide for Sizes | Cuts low-poly faces where the body bends; resize again after. |
-| Remove Keys | Removes all keys Auto Resize made on the selected meshes. |
+| Remove Keys | Removes all keys Auto Resize made on the selected meshes. From Edit Mode it leaves Edit Mode, like **Resize**. |
 
 ## Sizes
 
@@ -47,6 +49,8 @@ Not sure which size the clothing was made on? Select it with its skin and click 
 
 - Without skin, nothing is read: pick the size yourself.
 - If two sizes fit about alike, or none fits, it says so and changes nothing.
+- A size key that **Resize** made and still shows on the clothing is switched off with it, so the next resize starts from the clothing's own shape.
+- From Edit Mode it leaves Edit Mode when it switches the size, so that **Ctrl+Z** can put it back. A second **Ctrl+Z** returns to Edit Mode.
 - **Resize** warns when the From Body's size fits the skin clearly worse than another. Resized from the wrong size, clothing comes out too big or sinks in.
 
 ### Shared by All Sizes

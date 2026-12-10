@@ -24,7 +24,7 @@ Hair Weights replaces all weights except [locked groups](Glossary#locked-groups)
 
 ## Own Skeleton
 
-**Own Skeleton** builds bone chains from the hair itself, for hair no game skeleton fits. You set how many chains each area gets: the hair there is cut into that many columns side by side, one chain down each. A round ponytail or braid gets a chain of its own.
+**Own Skeleton** builds bone chains from the hair itself, for hair no game skeleton fits. The hair is sorted into back, left side, right side and bangs by where it hangs. You set how many chains each area gets. The hair there is cut into that many lanes side by side, each with an equal share of the hair. One chain runs down each lane. The chains of one area have their joints at the same heights.
 
 1. Set **Skeleton** to **Own Skeleton**.
 2. Set **Hair Type**: **Ponytail** for hair tied into one tail, else **Loose**.
@@ -41,18 +41,21 @@ Instant Edit's export writes the skeleton and its physics.
 | Setting | What it does |
 | --- | --- |
 | **Hair Type** | **Loose**: hair down the back gets **Back Chains** chains side by side. **Ponytail**: all hair behind the head is tied into one tail with **Ponytail Chains** chains, which the game swings as one and doesn't hold to the back. |
-| **Back Chains** | Chains down the back, 1 to 4 (Loose). With 2, they split straight behind. |
-| **Ponytail Chains** | Chains of the tied tail, side by side, 1 to 3 (Ponytail). |
-| **Left Side Chains**, **Right Side Chains** | Chains on the character's left and right side, from the front back, 1 or 2 each. |
-| **Bang Chains** | Chains across the front, 1 to 6. On short hair (nothing longer than 20 cm, a ponytail or bun counted too) they go all around the head instead, the first in front. |
-| **Detect** | Sets the counts to what the selected hair gets with columns **Chain Spacing** wide (at most 3 behind and 2 per side). Areas with no hair keep their counts. |
-| **Chain Spacing** (Options) | Column width for **Detect**, and how close separate ponytails or braids merge into one chain (default 0.08 m). |
+| **Back Chains** | Chains down the back, side by side, 0 to 4 (Loose). |
+| **Ponytail Chains** | Chains of the tied tail, side by side, 0 to 3 (Ponytail). |
+| **Left Side Chains**, **Right Side Chains** | Chains on the character's left and right side, from the front back, 0 to 2 each. |
+| **Bang Chains** | Chains across the front, 0 to 6. With 2 or more, bangs parted to both sides get a chain on each side, even when one side has less hair. On short hair (hardly any of it hangs below the chin) they go all around the head instead, the first in front. |
+| **Detect** | Sets the counts from the selected hair: a chain per **Chain Spacing** of each area's width, within each count's range. Areas without hair keep their counts. On short hair it sets **Bang Chains** only. |
+| **Chain Spacing** (Options) | How wide a chain's share of the hair is when **Detect** counts the chains (default 0.08 m). It does not change the chains the counts build. |
 | **Bones** (Add Chain) | Bones in the added chain, 1 to 10; 0 gives it one per 10 cm, like the built chains (2 to 5). |
 
 - The hair starts to hang at each chain's first bone; **Hang Start** and **Hang Length** don't apply.
-- An area with too little hair for its count gets fewer chains; **Hair Weights** reports it ("Built 1 of 2 Left Side chains: too little hair there for more").
-- On short hair each chain takes a slice of the head; a slice holding locks far apart puts its chain between them, off the hair. More **Bang Chains** make the slices narrower.
-- A round bun standing up off the head gets a light chain, which moves less. Hair in a column never does.
+- An area with too little hair for its count gets fewer chains. **Hair Weights** reports it ("Built 1 of 2 Left Side chains: too little hair there for more").
+- A count of 0 builds no chains there, for hair that should stay still in that area. With every count at 0 nothing is built ("Every chain count is 0: no chains built").
+- An area you asked chains for that has no hair gets none. **Hair Weights** reports that too ("No hair found for Left Side Chains: none built").
+- A chain stops where the hair it follows ends. So an outer chain over a rounded bottom can have fewer bones than its neighbors.
+- On short hair each chain takes an equal slice of the head. More **Bang Chains** make the slices narrower.
+- A bun standing up off the head gets a light chain, which moves less. A chain that starts at the lower edge of the scalp never does.
 
 ## If it doesn't work
 
@@ -60,3 +63,4 @@ Instant Edit's export writes the skeleton and its physics.
 - **Swing feels off** → try another skeleton under **Also fitting**.
 - **Short hair gets no hair skeleton** → lower **Hang Start**.
 - **A ponytail tears, clips into itself or sticks to the back in game** → set **Hair Type** to **Ponytail** and click **Rebuild Chains**.
+- **Some hair has no chain** → raise that area's count or click **Detect**, then **Rebuild Chains**. Or add a chain along that hair with **Add Chain**.

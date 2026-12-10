@@ -11,7 +11,7 @@ The **Customize+** tab shows a [Customize+](https://github.com/Aether-Tools/Cust
 3. Pick **All Armatures** or **One Armature**.
 4. Click **Apply**.
 
-**Alt Shift C** turns it off and on. **Remove** takes it off for good.
+**Alt Shift C** turns it off and on. With **All Armatures**, turning it on also puts it on armatures you imported since **Apply**. **Remove** takes it off for good.
 
 ## Settings
 
