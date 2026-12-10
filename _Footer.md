@@ -1,1 +1,1 @@
-Magic Fit by Luci_xiv · [GitHub](https://github.com/link-0402/MagicFit) · [Discord](https://discord.gg/w5vzsPXsE7) · [Report an issue](https://github.com/link-0402/MagicFit/issues) · [Buy Me a Coffee](https://buymeacoffee.com/luci_xiv) · Unofficial community tool, not affiliated with Square Enix.
+Magic Fit by Luci_xiv · [GitHub](https://github.com/link-0402/MagicFit) · [Discord](https://discord.gg/w5vzsPXsE7) · [Report an issue](https://github.com/link-0402/MagicFit/issues) · [Ko-fi](https://ko-fi.com/luci_xiv) · Unofficial community tool, not affiliated with Square Enix.
