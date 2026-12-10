@@ -45,7 +45,8 @@ Instant Edit's export writes the skeleton and its physics.
 | **Ponytail Chains** | Chains of the tied tail, side by side, 0 to 3 (Ponytail). |
 | **Left Side Chains**, **Right Side Chains** | Chains on the character's left and right side, from the front back, 0 to 2 each. |
 | **Bang Chains** | Chains across the front, 0 to 6. With 2 or more, bangs parted to both sides get a chain on each side, even when one side has less hair. On short hair (hardly any of it hangs below the chin) they go all around the head instead, the first in front. |
-| **Detect** | Sets the counts from the selected hair: a chain per **Chain Spacing** of each area's width, within each count's range. Areas without hair keep their counts. On short hair it sets **Bang Chains** only. |
+| **Bun Chains** | Chains for buns or topknots standing on the head, one per bun, largest first, 0 to 2. A bun's chain runs from the scalp straight out through it with two bones, and the whole bun follows it, so it wobbles as one piece in game. No other chain takes the bun's hair. |
+| **Detect** | Sets the counts from the selected hair: a chain per **Chain Spacing** of each area's width, within each count's range. Areas without hair keep their counts, and **Bun Chains** stays as you set it. On short hair it sets **Bang Chains** only. |
 | **Chain Spacing** (Options) | How wide a chain's share of the hair is when **Detect** counts the chains (default 0.08 m). It does not change the chains the counts build. |
 | **Bones** (Add Chain) | Bones in the added chain, 1 to 10; 0 gives it one per 10 cm, like the built chains (2 to 5). |
 
@@ -55,7 +56,10 @@ Instant Edit's export writes the skeleton and its physics.
 - An area you asked chains for that has no hair gets none. **Hair Weights** reports that too ("No hair found for Left Side Chains: none built").
 - A chain stops where the hair it follows ends. So an outer chain over a rounded bottom can have fewer bones than its neighbors.
 - On short hair each chain takes an equal slice of the head. More **Bang Chains** make the slices narrower.
-- A bun standing up off the head gets a light chain, which moves less. A chain that starts at the lower edge of the scalp never does.
+- Without **Bun Chains**, a bun standing up off the head gets a light chain, which moves less. A chain that starts at the lower edge of the scalp never does.
+- A bun chain holds the hair that stands off the head around it, from its first bone's level up. Move its bones to change that. A chain you added becomes a bun chain when you set its kind to **Bun** in the list. When a bun is split over several meshes, weight them together (the arrow next to **Hair Weights**).
+- When **Bun Chains** finds no bun, **Hair Weights** reports it ("No bun or topknot standing on the head found for Bun Chains: none built").
+- Bun chains need an Instant Edit version that knows them. An older one stops the export with "invalid chain type 'bun'".
 
 ## If it doesn't work
 
@@ -63,4 +67,6 @@ Instant Edit's export writes the skeleton and its physics.
 - **Swing feels off** → try another skeleton under **Also fitting**.
 - **Short hair gets no hair skeleton** → lower **Hang Start**.
 - **A ponytail tears, clips into itself or sticks to the back in game** → set **Hair Type** to **Ponytail** and click **Rebuild Chains**.
+- **A bun or topknot doesn't move in game** → set **Bun Chains** to 1 and click **Rebuild Chains**.
+- **"Bun chain 02 moves no hair: no hair stands off the head around its upper half"** → move the chain's last bone into the bun, or give the chain another kind.
 - **Some hair has no chain** → raise that area's count or click **Detect**, then **Rebuild Chains**. Or add a chain along that hair with **Add Chain**.
