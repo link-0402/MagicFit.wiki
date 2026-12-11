@@ -60,7 +60,9 @@ Turn on **Stretch Limbs**: Second Life bodies have longer arms and legs. The rep
 
 An export doesn't record how its pieces were turned on the avatar, so some come in a quarter turn off. Line Up tries the pieces at each quarter turn and keeps the one where they fit the body clearly best. The report then says so ("turned 90° to fit the Second Life Body").
 
-Each piece is placed on its own, so pieces that belong together (skirt layers, a strap and its top) can slide apart. To keep them together, put them in place on each other by hand and join them (Ctrl+J): Line Up moves a joined object as one piece. Joining pieces you haven't moved stacks them at the export's point, and that can't fit the body.
+Pieces whose edges meet exactly in the export (a strap and its top, the front and back of leggings) are put together first and placed as one; their seams are closed again after the fit. The report names them ("Put together where their edges meet: ..."). If such a group doesn't fit the body, its pieces are placed one by one instead.
+
+Other pieces are placed on their own, so pieces that only overlap (skirt layers, a zipper over a gap) can slide apart. To keep them together, put them in place on each other by hand and join them (Ctrl+J): Line Up moves a joined object as one piece. Joining pieces you haven't moved stacks them at the export's point, and that can't fit the body.
 
 - **"Set the Second Life Body in Magic Fit's preferences to line up Second Life pieces":** do step 1.
 - **"Line up the Second Life pieces on their own, without other meshes":** select only the imported pieces.
