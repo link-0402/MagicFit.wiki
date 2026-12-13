@@ -56,9 +56,9 @@ Some .dae exports have no rigging: every piece sits at one point, scaled from a 
 2. Import the .dae, keep **Outfit** picked and set the **Body**.
 3. In Object Mode, select all the imported pieces and click **Line Up**.
 
-Turn on **Stretch Limbs** when the source body has longer arms and legs than yours. The report lists the pieces that did not fit ("Not placed, put at the torso"): move them by hand. It leaves the export's tiny root prim as it is ("Skipped").
+Turn on **Stretch Limbs** when the source body has longer arms and legs than yours. The report lists the pieces that did not fit ("Not placed, put at the torso"): move them by hand. It leaves the export's tiny root prim and meshes without vertices as they are ("Skipped").
 
-An export doesn't record how its pieces were turned on the avatar, so some come in a quarter turn off. Line Up tries the pieces at each quarter turn and keeps the one where they fit the body clearly best. The report then says so ("turned 90° to fit the source body").
+An export doesn't record how its pieces were turned on the avatar. Most face +X, so Line Up turns the pieces from +X to the way the source body faces. It also tries the other quarter turns, and keeps one of those only where the pieces fit the body clearly better. The report then says so ("turned 90° to fit the source body").
 
 Pieces whose edges meet exactly in the export (a strap and its top, the front and back of leggings) are put together first and placed as one; their seams are closed again after the fit. The report names them ("Put together where their edges meet: ..."). If such a group doesn't fit the body, its pieces are placed one by one instead.
 
@@ -67,6 +67,8 @@ Other pieces are placed on their own, so pieces that only overlap (skirt layers,
 - **"Add the body the pieces were made for to Source Bodies in Magic Fit's preferences":** do step 1.
 - **"Line up the unrigged pieces on their own, without other meshes":** select only the imported pieces.
 - **"Only root prims are selected: select the export's other pieces":** a single small piece on its own can't be told from an export's root prim. Select the export's other pieces with it.
+- **"No unrigged pieces to line up: the selected meshes are root prims or meshes without vertices":** select the export's other pieces.
+- **The whole outfit ends up a quarter turn off:** pieces that fit the body about as well at any turn (boots, loose accessories) keep the usual facing. Undo, turn all the pieces together about Z so their front faces +X, and line up again.
 - **"No body for unrigged pieces in ...":** the file needs a mesh bent by an armature with an mPelvis bone.
 - **Demo signs, heeled shoes and most hair stay unplaced:** they do not lie on the body's skin (heels need raised feet). Use [Hair mode](#hair) for hair.
 - **A piece lands in the wrong spot:** Line Up keeps an outfit's pieces together. A piece that fits one spot far better than any other still stays there. Demo text lies on the skin like cloth. Check every piece after Line Up and move such pieces by hand.
