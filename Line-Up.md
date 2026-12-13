@@ -48,26 +48,26 @@ The line under **Use Source Body** names the body and file Line Up will use for 
 - **"Fitted but not eased, easing would not have improved it":** those meshes keep the fit around the source body. Nothing to do.
 - **Small patches of the body show at the bust:** fix them with [Body Fit](Body-Fit).
 
-## Second Life pieces
+## Unrigged pieces
 
-Firestorm's .dae exports have no rigging, and every piece sits at one point. Line Up first puts each piece on the Second Life body the clothes were made for, then lines that body up with yours.
+Some .dae exports have no rigging: every piece sits at one point, scaled from a unit cube. Line Up first puts each piece on the body the clothes were made for, then lines that body up with yours.
 
-1. In **Edit → Preferences → Add-ons → Magic Fit**, set **Second Life Body** to the body's devkit .blend (for example the eBody devkit). The preferences show the body and feet Line Up found in it.
+1. Add the body's devkit .blend to the source bodies (step 2 of [Source bodies](#source-bodies)). Line Up uses the first listed body whose rig has an mPelvis bone.
 2. Import the .dae, keep **Outfit** picked and set the **Body**.
 3. In Object Mode, select all the imported pieces and click **Line Up**.
 
-Turn on **Stretch Limbs**: Second Life bodies have longer arms and legs. The report lists the pieces that did not fit ("Not placed, put at the torso"): move them by hand. It leaves the export's tiny root prim as it is ("Skipped").
+Turn on **Stretch Limbs** when the source body has longer arms and legs than yours. The report lists the pieces that did not fit ("Not placed, put at the torso"): move them by hand. It leaves the export's tiny root prim as it is ("Skipped").
 
-An export doesn't record how its pieces were turned on the avatar, so some come in a quarter turn off. Line Up tries the pieces at each quarter turn and keeps the one where they fit the body clearly best. The report then says so ("turned 90° to fit the Second Life Body").
+An export doesn't record how its pieces were turned on the avatar, so some come in a quarter turn off. Line Up tries the pieces at each quarter turn and keeps the one where they fit the body clearly best. The report then says so ("turned 90° to fit the source body").
 
 Pieces whose edges meet exactly in the export (a strap and its top, the front and back of leggings) are put together first and placed as one; their seams are closed again after the fit. The report names them ("Put together where their edges meet: ..."). If such a group doesn't fit the body, its pieces are placed one by one instead.
 
 Other pieces are placed on their own, so pieces that only overlap (skirt layers, a zipper over a gap) can slide apart. To keep them together, put them in place on each other by hand and join them (Ctrl+J): Line Up moves a joined object as one piece. Joining pieces you haven't moved stacks them at the export's point, and that can't fit the body.
 
-- **"Set the Second Life Body in Magic Fit's preferences to line up Second Life pieces":** do step 1.
-- **"Line up the Second Life pieces on their own, without other meshes":** select only the imported pieces.
-- **"Only root prims are selected: select the Second Life export's pieces":** a single small piece on its own can't be told from an export's root prim. Select the export's other pieces with it.
-- **"No Second Life body in ...":** the file needs a mesh bent by an armature with an mPelvis bone.
+- **"Add the body the pieces were made for to Source Bodies in Magic Fit's preferences":** do step 1.
+- **"Line up the unrigged pieces on their own, without other meshes":** select only the imported pieces.
+- **"Only root prims are selected: select the export's other pieces":** a single small piece on its own can't be told from an export's root prim. Select the export's other pieces with it.
+- **"No body for unrigged pieces in ...":** the file needs a mesh bent by an armature with an mPelvis bone.
 - **Demo signs, heeled shoes and most hair stay unplaced:** they do not lie on the body's skin (heels need raised feet). Use [Hair mode](#hair) for hair.
 - **A piece lands in the wrong spot:** Line Up keeps an outfit's pieces together. A piece that fits one spot far better than any other still stays there. Demo text lies on the skin like cloth. Check every piece after Line Up and move such pieces by hand.
 
@@ -86,5 +86,5 @@ Then add weights with [Hair Weights](Hair-Weights).
 | Push Out | Pushes hair out where it's inside the head. |
 | Distance | How far the hair stays off the scalp. |
 
-- **Hair must stand upright and face the front;** Line Up doesn't turn it. Only Second Life hair, as imported, is turned to face the front ("turned -90° to face the front (a Second Life export)").
+- **Hair must stand upright and face the front;** Line Up doesn't turn it. Only hair from an export of unrigged pieces, as imported, is turned to face the front ("turned -90° to face the front (an export of pieces facing +X)").
 - **Clips into shoulders or back:** fix it with [Body Fit](Body-Fit).
