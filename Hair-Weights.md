@@ -45,7 +45,7 @@ Instant Edit's export writes the skeleton and its physics.
 | **Back Chains** | Chains down the back, side by side, 0 to 4 (Loose). |
 | **Ponytail Chains** | Chains of the tied tail, side by side, 0 to 3 (Ponytail). |
 | **Left Side Chains**, **Right Side Chains** | Chains on the character's left and right side, from the front back, 0 to 2 each. |
-| **Bang Chains** | Chains across the front, 0 to 6. With 2 or more, bangs parted to both sides get a chain on each side, even when one side has less hair. On short hair (hardly any of it hangs below the chin) they go all around the head instead, the first in front. |
+| **Bang Chains** | Chains across the front, 0 to 6. With 2 or more, bangs parted to both sides get a chain on each side, even when one side has less hair. On short hair (hardly any of it hangs below the chin) they go all around the head instead, the first in front. Separate strands framing the face (beside the cheeks, ending above the shoulders) get a bangs chain of their own on top of this count; with 0 they stay side hair. |
 | **Bun Chains** | Chains for buns or topknots standing on the head, one per bun, largest first, 0 to 2. A bun's chain runs from the scalp straight out through it with two bones, and the whole bun follows it, so it wobbles as one piece in game. No other chain takes the bun's hair. |
 | **Detect** | Sets the counts from the selected hair: a chain per **Chain Spacing** of each area's width, within each count's range. Areas without hair keep their counts, and **Bun Chains** stays as you set it. On short hair it sets **Bang Chains** only. |
 | **Chain Spacing** (Options) | How wide a chain's share of the hair is when **Detect** counts the chains (default 0.08 m). It does not change the chains the counts build. |
