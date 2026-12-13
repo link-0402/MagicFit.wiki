@@ -34,6 +34,7 @@ Hair Weights replaces all weights except [locked groups](Glossary#locked-groups)
 6. To add a chain of your own: in the hair's Edit Mode, select the hair it should run along (one row of vertices is enough) and click **Add Chain**. **Bones** in the Adjust Last Operation panel sets how many bones it gets.
 7. To delete a chain: click it in the list, then press **Delete** with the mouse over the panel, or click **−** beside the list.
 8. Move, delete or add bones in the armature's Edit Mode if you like, then click **Hair Weights** again: it keeps your bones and chains.
+   To even out a chain's bones after moving them, select a bone of it in Edit Mode (or pick the chain in the list) and click **Even Bones**: it spreads the joints evenly along a smooth curve through yours, one bone per 10 cm, and keeps the chain's root and tip.
 9. **Rebuild Chains** builds new chains from the hair (after changing **Hair Type** or a count, say). Chains you added or deleted are lost.
 
 Instant Edit's export writes the skeleton and its physics.
