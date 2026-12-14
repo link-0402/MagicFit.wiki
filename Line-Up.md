@@ -44,6 +44,7 @@ The line under **Use Source Body** names the body and file Line Up will use for 
 - **"None listed in Magic Fit's preferences":** do step 2.
 - **"Needs Fit Shape":** turn on **Fit Shape**.
 - **"Read when Line Up runs":** a listed file changed or was not read yet. Nothing to do.
+- **"'...' uses Blender's window manager (through its drivers or properties): appending it crashes Blender. List a copy of the file without those drivers":** the body has drivers that read Blender's own settings (every Yet Another Devkit body does). Line Up checks each file in a separate Blender before loading any of it, so it skips this file instead of crashing. Save a copy with those drivers removed and list the copy.
 - **"Source body '...' not used: ...":** Line Up went on without it. The reason follows.
 - **"Fitted but not eased, easing would not have improved it":** those meshes keep the fit around the source body. Nothing to do.
 - **Small patches of the body show at the bust:** fix them with [Body Fit](Body-Fit).
@@ -65,6 +66,7 @@ Pieces whose edges meet exactly in the export (a strap and its top, the front an
 Other pieces are placed on their own, so pieces that only overlap (skirt layers, a zipper over a gap) can slide apart. To keep them together, put them in place on each other by hand and join them (Ctrl+J): Line Up moves a joined object as one piece. Joining pieces you haven't moved stacks them at the export's point, and that can't fit the body.
 
 - **"Add the body the pieces were made for to Source Bodies in Magic Fit's preferences":** do step 1.
+- **"... appending it crashes Blender. List a copy of the file without those drivers":** the listed body file can't be used as it is. See the same message under [Source bodies](#source-bodies).
 - **"Line up the unrigged pieces on their own, without other meshes":** select only the imported pieces.
 - **"Only root prims are selected: select the export's other pieces":** a single small piece on its own can't be told from an export's root prim. Select the export's other pieces with it.
 - **"No unrigged pieces to line up: the selected meshes are root prims or meshes without vertices":** select the export's other pieces.
