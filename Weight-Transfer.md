@@ -11,13 +11,13 @@ The weight transfer logic is originally based on Robust Weight Transfer, but var
 4. For several meshes, select them all and turn on **Apply to All Selected** (arrow left of the button).
 5. Click **Transfer Weights**. **Ctrl Z** undoes it.
 
-Fix details afterwards with the [Weight Brushes](Weight-Brushes). [Locked groups](Glossary#locked-groups) are never changed.
+On a bound mesh in the rest pose, the transfer checks how tight fabric follows the back of the thighs during strides and hip bends. Check the result in motion, especially where the legs meet. Use the [Weight Brushes](Weight-Brushes) for local fixes. [Locked groups](Glossary#locked-groups) are never changed.
 
 | Setting | What it does |
 | --- | --- |
 | **Transfer Mask** | Only transfer where this group has weight. |
 | **Inpaint Mask** | Fill these points from their neighbors instead of the body (thongs, crotch strips). |
-| **Rigid** | Hard parts (buckles, rings) move as one piece. Transfer them together with what they're attached to. |
+| **Rigid** | For rings and buckles, turn this on only for the metal object. Select the fabric with it and use **Apply to All Selected**. Fabric vertices within 2 mm follow the metal. The hold fades along the fabric over the size of the piece, up to 3 cm. Strong bone scaling can still stretch the metal. |
 | **Soft** (next to **Rigid**) | Pieces longer than 8 cm, like chain straps, bend gently along the body. They stay in place. A chain between the breasts keeps its width under larger breasts. Smaller pieces move as one piece, as with **Rigid**. |
 | **Use Deformed: Body / Meshes / Pose** | **Body** and **Meshes** use shape keys and modifiers. Turn **Meshes** off if Mirror or Subdivision isn't applied. If **Body** is off and the body's shape keys or modifiers move it or change its weights, the transfer warns. **Pose** (off by default) also matches in the pose the body shows, such as legs apart. It needs **Body** on and **With Customize+** off. |
 | **With Customize+** (needs [Customize+](Customize-Plus) on) | Fits the cloth to the body's Customize+ template: where the template's bigger thighs or butt would push the skin through the cloth, the cloth follows that skin, and a thong over the butt cleft is lifted out of it. Without it, the cloth follows a typical template with thicker thighs and butt. |
