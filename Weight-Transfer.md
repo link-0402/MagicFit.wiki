@@ -11,7 +11,7 @@ The weight transfer logic is originally based on Robust Weight Transfer, but var
 4. For several meshes, select them all and turn on **Apply to All Selected** (arrow left of the button).
 5. Click **Transfer Weights**. **Ctrl Z** undoes it.
 
-On a bound mesh in the rest pose, the transfer checks how tight fabric follows the back of the thighs during strides and hip bends. Check the result in motion, especially where the legs meet. Use the [Weight Brushes](Weight-Brushes) for local fixes. [Locked groups](Glossary#locked-groups) are never changed.
+On a bound mesh in the rest pose, the transfer checks how tight fabric follows the back of the thighs during strides and hip bends. Check the result in motion, especially where the legs meet. Use the [Weight Brushes](Weight-Brushes) for local fixes. [Locked groups](Glossary#locked-groups) are never changed; the new weights share what they leave.
 
 | Setting | What it does |
 | --- | --- |
@@ -23,6 +23,8 @@ On a bound mesh in the rest pose, the transfer checks how tight fabric follows t
 | **With Customize+** (needs [Customize+](Customize-Plus) on) | Fits the cloth to the body's Customize+ template: where the template's bigger thighs or butt would push the skin through the cloth, the cloth follows that skin, and a thong over the butt cleft is lifted out of it. Without it, the cloth follows a typical template with thicker thighs and butt. |
 | **Partial Reweight** | Only replace weights near the body, fading into the old ones. |
 | **Smooth Crotch** (in **Settings**, off by default) | Averages the weights of the cloth between the legs once, so it stretches less when the legs part. The cloth then follows the body less closely there, so tight bottoms can clip at the crotch when moving. Has no effect with **With Customize+**, a **Pose** transfer or **Rigid**. |
+| **Seam Sync** (in **Settings**) | Gives touching edges the same weights, so seams don't open. With **Apply to All Selected**, also where the selected meshes meet. |
+| **Fill In Together** (in **Settings**, off by default) | Also fills in what the body can't give across the selected meshes, as if they were one mesh. |
 | **Max Groups** | Bone weights per point (8; use 4 for VRChat/Unity). |
 
 ## If it doesn't work

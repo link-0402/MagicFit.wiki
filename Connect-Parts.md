@@ -13,6 +13,8 @@
 
 The body and [locked groups](Glossary#locked-groups) are never changed.
 
+On a mesh set to **Rigid** ([Weight Transfer](Weight-Transfer)), each piece gets one set of weights, so buckles and rings keep their shape.
+
 ## Settings
 
 | Setting | What it does |

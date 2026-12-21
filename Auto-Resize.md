@@ -43,6 +43,8 @@ Resizes to other sizes of the same body (chest, legs, styles) without switching 
 2. Turn on **Sizes** and click the values to resize to (**Shift-click** for several).
 3. Select the clothing and click **Resize to N Sizes**. Each size becomes its own key.
 
+With a separate **To Body**, the sizes are that body's, and the one it shows now is made too.
+
 ### Detect From Size
 
 Not sure which size the clothing was made on? Select it with its skin and click the magnifier next to **From Body**. It reads the size from the skin the mod carries (faces with the game's skin material) and switches the From Body to it (chest size, Rue, Lavabod, Buff...). **Ctrl+Z** puts it back.

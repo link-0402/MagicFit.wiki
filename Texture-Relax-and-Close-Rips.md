@@ -40,4 +40,6 @@ Closes gaps where one side of a seam moved and the other stayed (e.g. after prop
 
 - **Wrong side moved** → hide the side to keep (**H**); hidden points never move.
 - **Wide rip not found / parts that should stay apart picked** → raise / lower **Max Gap**.
-- **Hairline crack stays** → turn on **Weld**.
+- **Hairline crack stays** → turn on **Weld**. On double-sided cloth it joins one side at most.
+- **Rip between two pieces along a very sharp fold not found** (under about 20°) → join its sides by hand with Blender's **Merge** (**M**).
+- **No rips found on double-sided cloth** → its front and back need the same triangles, which Blender's **Tris to Quads** can change. Delete the back, duplicate the front (**Shift D**) and flip the copy's normals.
