@@ -4,7 +4,7 @@ The **Weight Brushes** paint [weights](Glossary#weights) by hand, to fix details
 
 ![Weight Brushes panel](images/weight-brushes/panel.png)
 
-Click **Paint Weights** on **Weights → General**, or pick **Weight Brushes** in the toolbar in Weight Paint mode. Each sub-tab of the **Weights** tab is a mode: Skirt and Heels are on [Skirt and Heel Weights](Skirt-and-Heel-Weights), Hair on [Hair Weights](Hair-Weights), Face on [Face Weights](Face-Weights), Earring on [Earring Weights](Earring-Weights). Keys are on [The Sidebar](The-Sidebar). A dashed cursor means something is missing; it says what. [Locked groups](Glossary#locked-groups) are never changed.
+Click **Paint Weights** on **Weights → General**, or pick **Weight Brushes** in the toolbar in Weight Paint mode. Each sub-tab of the **Weights** tab is a mode: Skirt and Heels are on [Skirt and Heel Weights](Skirt-and-Heel-Weights), Hair on [Hair Weights](Hair-Weights), Face on [Face Weights](Face-Weights), Earring on [Earring Weights](Earring-Weights). **F** sets the brush size, **Shift F** its strength, **[** and **]** make it smaller and bigger. A dashed cursor means something is missing; it says what. [Locked groups](Glossary#locked-groups) are never changed.
 
 ## Copy
 

@@ -29,3 +29,4 @@ Face Weights replaces all bone weights except [locked groups](Glossary#locked-gr
 - **Warning about a mod's face** → turn the mod off in TexTools, click **Read the Game's Faces Again**.
 - **Face moves oddly** → wrong **Game Face**; use the one in the mod's file name.
 - **Eyeballs poke through shut lids** → set the **Eyeballs** mesh.
+- **"No gap between the lips was found"** → the mouth was fitted along the deepest crease near the game's lips: check it in the **Talk** test pose and touch it up with the Face Brush.

@@ -8,7 +8,7 @@ The weight transfer logic is originally based on Robust Weight Transfer, but var
 1. Open **Weights → General**.
 2. Pick the **Body** below the tabs ([The Sidebar](The-Sidebar)).
 3. Make the clothing mesh active (Object or Weight Paint mode).
-4. For several meshes, select them all and turn on **Apply to All Selected** (arrow left of the button).
+4. For several meshes, select them all and turn on **Apply to All Selected** (arrow left of the button). The line under the button says which meshes get weights.
 5. Click **Transfer Weights**. **Ctrl Z** undoes it.
 
 On a bound mesh in the rest pose, the transfer checks how tight fabric follows the back of the thighs during strides and hip bends. Check the result in motion, especially where the legs meet. Use the [Weight Brushes](Weight-Brushes) for local fixes. [Locked groups](Glossary#locked-groups) are never changed; the new weights share what they leave.

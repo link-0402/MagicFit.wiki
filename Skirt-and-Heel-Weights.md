@@ -8,7 +8,7 @@
 
 1. Give the mesh body weights first ([Weight Transfer](Weight-Transfer)).
 2. Open **Weights → Skirt** and pick the **Body**.
-3. Click **Skirt Weights** (the arrow next to it does all selected meshes).
+3. Click **Skirt Weights** (the arrow next to it does all selected meshes; the line under the button says which).
 4. Fix spots with **Paint Skirt Weights**.
 
 | Setting | What it does |

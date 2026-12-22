@@ -1,7 +1,7 @@
 # Magic Fit
 
 Magic Fit is a Blender add-on for Final Fantasy XIV modders. It weights, fits, resizes and repairs clothing, hair and
-faces for the game. These pages describe **version 1.1.1**.
+faces for the game. These pages describe the latest version.
 
 ![The Magic Fit tab in Blender's sidebar](images/sidebar.png)
 
@@ -17,6 +17,7 @@ New here? Read [Installation and Setup](Installation-and-Setup). Unfamiliar word
 | Make a skirt swing or heels stiff | [Skirt and Heel Weights](Skirt-and-Heel-Weights) |
 | Weight new hair | [Hair Weights](Hair-Weights) |
 | Weight a custom face | [Face Weights](Face-Weights) |
+| Make earrings dangle | [Earring Weights](Earring-Weights) |
 | Fix clipping into the body | [Body Fit](Body-Fit) |
 | Squish the skin under tight clothing | [Body Fit](Body-Fit#squish) |
 | Move an outfit to another body or size | [Auto Resize](Auto-Resize) |

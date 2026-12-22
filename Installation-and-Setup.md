@@ -1,6 +1,6 @@
 # Installation and Setup
 
-You need **Blender 5.2 or newer**. Weight Transfer needs 64-bit Windows; everything else works anywhere.
+You need **Blender 5.2 or newer**. The SciPy that Magic Fit brings along is for 64-bit Windows. Without it (Linux, macOS), Weight Transfer, Restore Structure's **Shape**, placing unrigged pieces and Line Up's **Use Source Body** don't work, and Fit Slide and Squish keep less of the mesh's shape. Everything else works anywhere.
 
 1. In Blender, open **Edit → Preferences → Get Extensions**.
 2. Click **Repositories**, then **+**, then **Add Remote Repository**, and paste:

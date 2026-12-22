@@ -7,7 +7,7 @@
 1. Place the hair on the head where imported models go (see [Line-Up](Line-Up)).
 2. Open **Weights** → **Hair**.
 3. Pick the hair's **Race**; leave **Skeleton** on **Best Match**.
-4. Click **Hair Weights** (the arrow next to it treats all selected meshes as one hair).
+4. Click **Hair Weights** (the arrow next to it treats all selected meshes as one hair; the line under the button says which meshes it weights).
 5. Write down the **EST entry** the panel shows.
 6. In Penumbra: **Edit Mod** → **Meta Manipulations** → add **Extra Skeleton Parameters** (hair slot, race and gender, hair number) with that entry. Instant Edit export does this for you.
 7. Touch up with **Paint Hair Weights** in the **Hair Brush** panel.
@@ -19,6 +19,10 @@
 | **Hang Start** | Hair closer to the scalp only follows the head. |
 | **Hang Length** | How quickly hair past Hang Start hangs from the hair bones. |
 | **Neck Weight** | Neck's share of the part that doesn't hang. |
+| **Chain Stretch** (Options) | For hair longer than its chain of bones. 0: it bends only at the bones' joints. Toward 1: it bends evenly along its whole length instead of swinging from the last bone. |
+| **Joint Blend** (Options) | How smoothly the bones blend into each other at their joints. Higher: softer bends. |
+| **Layer Range** (Options) | Layers of hair this close on each other get the same weights, so they move together and don't pass through each other. 0: each layer on its own. |
+| **Ears** (Options) | Miqo'te only: cat ears in the hair move with the ear bones. |
 
 Hair Weights replaces all weights except [locked groups](Glossary#locked-groups). **Current Group** limits only the brush; the button always gives all weights.
 
@@ -47,7 +51,7 @@ Instant Edit's export writes the skeleton and its physics.
 | **Left Side Chains**, **Right Side Chains** | Chains on the character's left and right side, from the front back, 0 to 2 each. |
 | **Bang Chains** | Chains across the front, 0 to 6. With 2 or more, bangs parted to both sides get a chain on each side, even when one side has less hair. On short hair (hardly any of it hangs below the chin) they go all around the head instead, the first in front. Separate strands framing the face (beside the cheeks, ending above the shoulders) get a bangs chain of their own on top of this count; with 0 they stay side hair. |
 | **Bun Chains** | Chains for buns or topknots standing on the head, one per bun, largest first, 0 to 2. A bun's chain runs from the scalp straight out through it with two bones, and the whole bun follows it, so it wobbles as one piece in game. No other chain takes the bun's hair. |
-| **Detect** | Sets the counts from the selected hair: a chain per **Chain Spacing** of each area's width, within each count's range. Areas without hair keep their counts, and **Bun Chains** stays as you set it. On short hair it sets **Bang Chains** only. |
+| **Detect** | Sets the counts from the selected hair: a chain per **Chain Spacing** of each area's width, within each count's range. Areas without hair keep their counts, and **Bun Chains** stays as you set it. On short hair it sets **Bang Chains** only. Where the hair can't hold that many chains, it sets the count that builds the most. |
 | **Chain Spacing** (Options) | How wide a chain's share of the hair is when **Detect** counts the chains (default 0.08 m). It does not change the chains the counts build. |
 | **Bones** (Add Chain) | Bones in the added chain, 1 to 10; 0 gives it one per 10 cm, like the built chains (2 to 5). |
 
