@@ -14,6 +14,7 @@ A brush that pushes clipping clothing out of the [body](Glossary#the-body) and p
 2. Select the clothing and enter [Edit Mode](Glossary#modes).
 3. Click **Fit to Body** (or pick the tool at the bottom of the toolbar).
 4. Choose a **Mode** and **Offset**, then brush over the problem areas.
+5. Clipping all over? Select the clothing (or the part) and click **Push Out Selection** instead: it pushes every selected vertex out to the **Offset** at once, in Push Out mode whatever **Mode** says.
 
 | Setting | What it does |
 | --- | --- |
@@ -27,6 +28,7 @@ A brush that pushes clipping clothing out of the [body](Glossary#the-body) and p
 - **A mod's own skin pieces** are pushed off the body like clothing: leave their object out of Edit Mode.
 - **Shape key or pose warning:** turn on **Shape Key Edit Mode** ([shape keys](Glossary#shape-keys), [poses](Glossary#rest-pose-and-pose)).
 - **Skirt not pulled in:** raise **Max Distance** or turn off **Limit Distance**.
+- **"... still inside the body" after Push Out Selection:** vertices next to hidden or unselected ones are held back by **Fade at Hidden**. Select more, or turn it off.
 
 ## Move
 
