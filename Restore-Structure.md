@@ -19,6 +19,7 @@ The shape your edits gave the mesh stays. Where the points lie in that shape goe
 - Faces you deleted stay deleted. Faces you cut or added stay as they are.
 - With shape keys, it restores the shape key you are editing. After [Auto Resize](Auto-Resize) that is the new size's key; the Basis stays.
 - Clicking again evens the mesh out a little more, and takes a little more of your edit back each time. Check for clipping afterward ([Body Fit](Body-Fit)).
+- Linked duplicates (**Alt+D** copies) share one mesh: it is restored once, from the snapshot one of them holds.
 - The snapshot is saved in the .blend file. The trash button (**Discard Snapshot**) removes it.
 
 ## If it doesn't work

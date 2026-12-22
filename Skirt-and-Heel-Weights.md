@@ -18,6 +18,8 @@
 | **Skin Weight** | Body weight kept where cloth lies on the body. At 0 the top of the skirt still blends from the body over **Blend Length**; set that to 0.001 to put it all on the skirt bones. |
 | **Body Weight** (Options) | Body weight kept everywhere; raise so the dress follows the legs. |
 
+- With **Auto**, layers lying on each other (a lining under the cloth) get the same body share, so they swing together.
+- A mesh set to **Rigid** in [Weight Transfer](Weight-Transfer) (buttons, buckles) keeps one set of weights per piece with **Skirt Weights** and **Heel Weights** too.
 - **Skirt bones missing** → the armature needs the `j_sk_` chains.
 - **"The body has no butt weights, so Auto didn't test them"** → pick a body weighted to the butt bones (`iv_shiri`), such as a devkit body.
 - **Judge it in game after one pose change**: right after loading, the skirt's physics can still sit skewed.

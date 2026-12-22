@@ -20,7 +20,7 @@
 | **Hang Length** | How quickly hair past Hang Start hangs from the hair bones. |
 | **Neck Weight** | Neck's share of the part that doesn't hang. |
 
-Hair Weights replaces all weights except [locked groups](Glossary#locked-groups).
+Hair Weights replaces all weights except [locked groups](Glossary#locked-groups). **Current Group** limits only the brush; the button always gives all weights.
 
 ## Own Skeleton
 

@@ -21,7 +21,7 @@ It reads the game's faces from your own FFXIV install (read-only; the add-on inc
 | **Match Neck** | Neck opening matches the body, no seam. |
 | **Face Repairs** | Fix one thing only: **Fix Eyelids**, **Snap Lashes**, **Fix Mouth**, **Attach Parts**, **Match Neck**. |
 
-Face Weights replaces all bone weights except [locked groups](Glossary#locked-groups).
+Face Weights replaces all bone weights except [locked groups](Glossary#locked-groups). **Current Group** limits only the brush; the button always gives all weights.
 
 ## If it doesn't work
 

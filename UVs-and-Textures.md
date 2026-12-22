@@ -14,6 +14,7 @@ Makes a clean layout with no overlaps. The old one is kept as **Old UVs**.
 | Setting | What it does |
 | --- | --- |
 | **Use Old Islands** | Cuts along the old island borders. |
+| **Use Marked Seams** | Also cuts along edges marked as seams (**Mark Seam** in Edit Mode). Off: marked seams are replaced. |
 | **Cut Sharp Edges** | Also cuts creases sharper than **Sharp Angle**. |
 | **Keep Orientation** | Keeps islands turned as before (easier texture transfer). |
 | **Margin** | Gap between islands. |

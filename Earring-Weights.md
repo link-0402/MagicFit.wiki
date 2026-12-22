@@ -22,7 +22,7 @@
 - Anything at or above the lobe (the hook or stud) follows the top bone.
 - Each vertex goes to the left or right earring by its side of the head, so one mesh can hold both earrings.
 - The armature gets the head bone and all ten earring bones if it lacks them, even when fewer are used.
-- Earring Weights replaces all weights except [locked groups](Glossary#locked-groups).
+- Earring Weights replaces all weights except [locked groups](Glossary#locked-groups). **Current Group** limits only the brush; the button always gives all weights.
 
 ## If it doesn't work
 

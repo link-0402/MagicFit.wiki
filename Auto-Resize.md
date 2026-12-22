@@ -32,6 +32,8 @@ From Edit Mode, **Resize** works on the meshes being edited and leaves Edit Mode
 | Key Name | Name of the new shape key (optional). |
 | Keep Close | Keeps tight clothing at its distance, the body covered, and straps hanging between two places they're held at (a bar between the cups) stretched. Leave on. |
 | Bridge Creases | Raise if clothing sinks into creases; 0 follows the skin. |
+| Smoothing | How much the body's change is smoothed out. Smaller keeps details like the navel, but clothing over deep creases can fold. Leave as it is. |
+| Rigid Parts | Separate pieces smaller than this (rings, studs, buckles) move whole without changing shape. 0: none. |
 | Subdivide for Sizes | Cuts low-poly faces where the body bends; resize again after. |
 | Remove Keys | Removes all keys Auto Resize made on the selected meshes. From Edit Mode it leaves Edit Mode, like **Resize**. |
 
@@ -78,7 +80,7 @@ When [Instant Edit](https://github.com/link-0402/XIV-Instant-Edit) exports a mod
 Sets the From Body's sliders (Squeeze, Squish, Push-Up...) to match a body imported from a mod.
 
 1. Import the mod's body so it lies on the From Body, and set the From Body's sizes to the mod's.
-2. Open **Match Sliders**, pick the imported body as **Mod Body**, click **Match Sliders**.
+2. Open **Match Sliders**, pick the imported body as **Mod Body**, click **Match Sliders**. From Edit Mode it leaves Edit Mode, so that **Ctrl+Z** can take it back.
 
 ## Clothing from another game
 
@@ -90,4 +92,7 @@ Sets the From Body's sliders (Squeeze, Squish, Push-Up...) to match a body impor
 - **Small tent over the chest on low-poly clothing** → **Subdivide for Sizes**, then resize again.
 - **Report says the bodies are far apart** → the sizes differ or the bodies aren't lined up.
 - **Report says the skin fits another size better** → [Detect From Size](#detect-from-size), then resize again.
+- **"The sizes were matched to ... in different ways"** → the sizes can differ in more than size: set **Match By** so they're all matched one way.
+- **"'From' and 'To' differ by ... cm in places"** → check there (often the chest) for creases, and move details tied to the skin, like piercings, by hand.
+- **Several sizes and one is refused** → no size gets a key: every size is matched before any key is written.
 - **A problem box shows above Resize** → it says what's missing.
