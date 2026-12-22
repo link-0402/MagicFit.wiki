@@ -55,9 +55,18 @@ Some .dae exports have no rigging: every piece sits at one point, scaled from a 
 
 1. Add the body's devkit .blend to the source bodies (step 2 of [Source bodies](#source-bodies)). Line Up uses the first listed body whose rig has an mPelvis bone.
 2. Import the .dae, keep **Outfit** picked and set the **Body**.
-3. In Object Mode, select all the imported pieces and click **Line Up**.
+3. In Object Mode, select all the imported pieces and click **Place Pieces**. It puts them on the source body and shows that body in a collection "Source Body".
+4. Check the pieces, and move, turn or scale the ones that are off. Hide your own body if it is in the way.
+5. Select the pieces again and click **Line Up**. It fits them from where they are and removes the source body.
 
-Turn on **Stretch Limbs** when the source body has longer arms and legs than yours. The report lists the pieces that did not fit ("Not placed, put at the torso"): move them by hand. It leaves the export's tiny root prim and meshes without vertices as they are ("Skipped").
+You can skip steps 3 and 4: Line Up then places the pieces itself.
+
+Turn on **Stretch Limbs** when the source body has longer arms and legs than yours. The report lists the pieces to look at and why ("Check these pieces: ..."); "not placed, put at the torso" means no spot fit. It leaves the export's tiny root prim and meshes without vertices as they are ("Skipped").
+
+- Pieces placed already stay where they are when you click **Place Pieces** again. With another source body listed first, they are placed anew from the import, without your corrections.
+- Shoes get the foot they were made for when the file has feet in several heel heights as separate meshes. For heels, raise your body's heels before you line up.
+- Hair goes on the source body's head. Line it up with a character's head in [Hair](#hair) afterwards.
+- Eyelets, buttons and other trim made of several parts go to the holes or the cloth they match on a larger piece.
 
 An export doesn't record how its pieces were turned on the avatar. Most face +X, so Line Up turns the pieces from +X to the way the source body faces. It also tries the other quarter turns, and keeps one of those only where the pieces fit the body clearly better. The report then says so ("turned 90° to fit the source body").
 
@@ -72,8 +81,9 @@ Other pieces are placed on their own, so pieces that only overlap (skirt layers,
 - **"No unrigged pieces to line up: the selected meshes are root prims or meshes without vertices":** select the export's other pieces.
 - **The whole outfit ends up a quarter turn off:** pieces that fit the body about as well at any turn (boots, loose accessories) keep the usual facing. Undo, turn all the pieces together about Z so their front faces +X, and line up again.
 - **"No body for unrigged pieces in ...":** the file needs a mesh bent by an armature with an mPelvis bone.
-- **Demo signs, heeled shoes and most hair stay unplaced:** they do not lie on the body's skin (heels need raised feet). Use [Hair mode](#hair) for hair.
-- **A piece lands in the wrong spot:** Line Up keeps an outfit's pieces together. A piece that fits one spot far better than any other still stays there. Demo text lies on the skin like cloth. Check every piece after Line Up and move such pieces by hand.
+- **"These pieces were placed on different source bodies":** click **Place Pieces** with all of them selected, or line them up separately.
+- **"Check these pieces: ...":** look at each one. "The body cuts through it", "off the middle", "away from the garment", "inside the body" and "no place found on the body" say what looked wrong. Some of them are fine.
+- **A piece lands in the wrong spot:** an export doesn't say where a single bow, charm or buckle belongs, and demo text lies on the skin like cloth. Undo, click **Place Pieces**, and move them there before you line up.
 
 ## Hair
 
