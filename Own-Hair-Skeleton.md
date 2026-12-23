@@ -24,7 +24,7 @@
 | **Left Side Chains**, **Right Side Chains** | 2 | Chains on the character's left and right side, 0 to 2 each. |
 | **Bang Chains** | 2 | Chains across the front, 0 to 6. On short hair they go all around the head. |
 | **Bun Chains** | 0 | Buns or topknots that get a chain, 0 to 2, the largest first. The bun wobbles as one piece. |
-| **Chain Spacing** (Options) | 0.08 m (8 cm) | How wide a strip of hair **Detect** gives each chain. |
+| **Chain Spacing** (Options) | 0.08 m (8 cm) | How far apart **Detect** wants the chains. Smaller gives you more of them. |
 
 **Neck Weight** and the other **Options** work as in [Hair Weights](Hair-Weights#settings). **Hang Start** and **Hang Length** don't apply: the hair hangs from each chain's first bone.
 
@@ -51,6 +51,7 @@
 
 - **"Give hair weights in Object or Weight Paint mode"** or **"Make the hair mesh active"** → leave Edit Mode (**Tab**) and click the hair mesh.
 - **Some hair has no chain** → raise that area's count or click **Detect**, then **Rebuild Chains**. Or add a chain along that hair with **Add Chain**.
+- **Hair sinks into the back or shoulders in game** → move that chain's bones toward the body side of the hair, click **Hair Weights** and export again. Instant Edit keeps the hair around each bone off the body, up to 3 cm from the bone.
 - **A ponytail tears, clips into itself or sticks to the back in game** → set **Hair Type** to **Ponytail** and click **Rebuild Chains**.
 - **A bun or topknot hardly moves in game** → set **Bun Chains** to 1 and click **Rebuild Chains**.
 - **"Bun chain 02 moves no hair"** → move the chain's last bone into the bun, or give it another kind.
