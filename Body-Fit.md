@@ -16,6 +16,8 @@ A brush that pushes clipping clothing out of the [body](Glossary#the-body) and p
 4. Choose a **Mode** and **Offset**, then brush over the problem areas.
 5. Clipping all over? Select the clothing (or the part) and click **Push Out Selection** instead: it pushes every selected vertex out to the **Offset** at once, in Push Out mode whatever **Mode** says.
 
+To fit a whole outfit in one go, stay in Object Mode, select all its pieces and click **Fit Garment**. Wherever skin shows through, all the clothing around moves out by the same amount and fades off, so layers, seams and buttons stay together and folds keep their shape. Pieces you don't select stay as they are.
+
 | Setting | What it does |
 | --- | --- |
 | Mode | Push Out, Tighten, or Fit (both). Ctrl swaps for one stroke. |
@@ -29,6 +31,9 @@ A brush that pushes clipping clothing out of the [body](Glossary#the-body) and p
 - **Shape key or pose warning:** turn on **Shape Key Edit Mode** ([shape keys](Glossary#shape-keys), [poses](Glossary#rest-pose-and-pose)).
 - **Skirt not pulled in:** raise **Max Distance** or turn off **Limit Distance**.
 - **"... still inside the body" after Push Out Selection:** vertices next to hidden or unselected ones are held back by **Fade at Hidden**. Select more, or turn it off.
+- **Fit Garment and Customize+:** with the [Customize+](Customize-Plus) preview on, it fits the clothing both with and without the template. The clothing needs weights for that.
+- **"Left 2 place(s) alone":** there the clothing lies more than 20 mm in the body, like a trouser leg next to the leg. Fit Garment doesn't stretch it that far: move it to where it belongs, then click again.
+- **A few places still show after Fit Garment:** brush them out with **Fit to Body**.
 
 ## Move
 
@@ -73,7 +78,7 @@ Pink marks on the body wherever its skin shows through a mesh you're working on 
 | The panel says | Meaning |
 | --- | --- |
 | skin shows in 3 places | Skin comes through in that many spots. **Up to** is how deep the mesh lies under the skin there. |
-| 2 places out of sight | The same, but nobody can see it as the model stands now: between thighs that touch, in a cleft or under another visible mesh. Marked faintly. |
+| 2 places out of sight | The same, but nobody can see it as the model stands now: between thighs that touch, in a cleft or under other visible clothing. Marked faintly. |
 | 40 vertices inside the body | Vertices of the mesh that are inside, seen or not. |
 | no skin shows | Something is inside, but none of it can be seen. |
 | clear | Nothing is inside, and no skin comes through. |
