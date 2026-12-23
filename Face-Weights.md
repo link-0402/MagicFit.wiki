@@ -15,7 +15,7 @@ It reads the game's faces from your own FFXIV install. It never changes the game
 7. Touch up with **Paint Face Weights**.
 
 - **Detect** goes by a name like `c0801f0002` on a mesh or material. Without one it goes by the shape: the race is then usually right, the face number often isn't.
-- **Keep the game's UV layout:** the face is matched to the game's through its UVs, which works best around the mouth. Any UV map on the mesh will do. A face with other UVs is matched by its shape.
+- **Keep the game's UV layout:** the face is matched to the game's through its UVs, which works best around the mouth. Any UV map on the mesh will do. A face with other UVs is matched by its shape. The same goes for a separate mesh lining the mouth.
 - **No armature needed:** without one, Magic Fit makes an armature named "Face Skeleton".
 - All bone weights are replaced except [locked groups](Glossary#locked-groups).
 
