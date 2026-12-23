@@ -56,10 +56,22 @@ Some .dae exports have no rigging: every piece sits at one point, scaled from a 
 1. Add the body's devkit .blend to the source bodies (step 2 of [Source bodies](#source-bodies)). Line Up uses the first listed body whose rig has an mPelvis bone.
 2. Import the .dae, keep **Outfit** picked and set the **Body**.
 3. In Object Mode, select all the imported pieces and click **Place Pieces**. It puts them on the source body and shows that body in a collection "Source Body".
-4. Check the pieces, and move, turn or scale the ones that are off. Hide your own body if it is in the way.
-5. Select the pieces again and click **Line Up**. It fits them from where they are and removes the source body.
+4. Click **Check Pieces**. It lists what looks wrong and changes nothing. Click a row to select its pieces and see the spot.
+5. Move, turn or scale the pieces that are off. Hide your own body if it is in the way.
+6. Click **Select All Pieces**, then **Line Up**. It fits them from where they are and removes the source body.
 
-You can skip steps 3 and 4: Line Up then places the pieces itself.
+You can skip steps 3 to 6 and click **Line Up** right away: it then places the pieces itself.
+
+| Check Pieces says | What to do |
+| --- | --- |
+| "... gap, ... wide, nothing over it" | Two edges face each other and no cloth covers the gap. Look for the zip or strip that belongs there, or move the pieces together. |
+| "... strip of skin between them" | Bare skin between two pieces. Often it is meant, like a cut-out. |
+| "runs ... inside the sole of the foot" | Set the body's heels to the shoe's heel height first. If it stays, the sole is turned or too high. |
+| "... pieces on the same spot" | The export holds the same piece more than once. Delete the ones you don't need. |
+| "left out, a smaller copy of ..." | Place Pieces left it alone. Select it on its own to use it. |
+| Anything else | Place Pieces was unsure of the piece. See "Check these pieces" below. |
+
+A row turns gray once one of its pieces has moved: click **Check Pieces** again. It looks at all the pieces again, even with only a few of them selected. It works after Line Up too, on your own body. It can't tell an opening that is meant from a fault, doesn't look for gaps in hair, and an empty list doesn't mean every piece is in the right place.
 
 Turn on **Stretch Limbs** when the source body has longer arms and legs than yours. The report lists the pieces to look at and why ("Check these pieces: ..."); "not placed, put at the torso" means no spot fit. It leaves the export's tiny root prim and meshes without vertices as they are ("Skipped").
 
