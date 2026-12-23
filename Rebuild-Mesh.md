@@ -32,4 +32,5 @@ Names, modifiers, weights, UVs, shape keys and materials carry over. **Restore O
 - **Want the old mesh back** → **Restore Original** (needs **Keep Original**).
 - **Folds look jagged** → lower **Normal Tolerance** (10° or less).
 - **"over the game's limit of 65,535 per mesh"** → lower **Density**, or split the mesh.
+- **Studs, rhinestones or chain links keep most of their triangles** → tiny parts can't lose many without changing shape. Use Blender's **Decimate** modifier on those pieces.
 - **Old settings in a saved file** → click **Reset to Defaults**.
