@@ -15,6 +15,7 @@ It reads the game's faces from your own FFXIV install. It never changes the game
 7. Touch up with **Paint Face Weights**.
 
 - **Detect** goes by a name like `c0801f0002` on a mesh or material. Without one it goes by the shape: the race is then usually right, the face number often isn't.
+- **Keep the game's UV layout:** the face is matched to the game's through its UVs, which works best around the mouth. Any UV map on the mesh will do. A face with other UVs is matched by its shape.
 - **No armature needed:** without one, Magic Fit makes an armature named "Face Skeleton".
 - All bone weights are replaced except [locked groups](Glossary#locked-groups).
 
@@ -57,6 +58,7 @@ Fix one thing and leave the rest alone. With meshes listed, they work on the lis
 - **"... was read from TexTools mods in the game's files"** → turn the mod off in TexTools, then click **Read the Game's Faces Again** in [Magic Fit's preferences](Installation-and-Setup#preferences).
 - **Eyeballs poke through shut lids** → set the **Eyeballs** mesh and click **Face Weights** again.
 - **"The left eyeball comes through the skin around the eye when it looks aside"** → move the eyeballs back by the amount it gives, then click **Face Weights** again.
+- **"The face's UVs aren't laid out like the game's, so it was matched by its shape"** → look at the **Talk** and **Shut Eyes** test poses and touch up with the brush. If you have a version of the face with the game's UVs, add them as another UV map and click **Face Weights** again.
 - **"No gap between the lips was found"** → look at the **Talk** test pose and touch up the mouth with the brush.
 - **"'...' is selected but not under Meshes, so not weighted"** → add it under **Meshes** if it's part of the face. Otherwise ignore this.
 - **"Left out '...': weighted to bones the face doesn't use"** → fine for hair and body meshes. A face part goes under **Lashes** or **Mouth**, or needs its old weights removed.
