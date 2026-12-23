@@ -65,11 +65,20 @@ A brush that pushes clipping clothing out of the [body](Glossary#the-body) and p
 
 ## Clipping
 
-Pink marks on the body wherever a mesh you're working on is inside it ([clipping](Glossary#clipping)).
+Pink marks on the body wherever its skin shows through a mesh you're working on ([clipping](Glossary#clipping)).
 
 1. Pick the **Body**, then turn on the checkbox in the **Clipping** panel header.
-2. Work as usual; the marks update live.
+2. Work as usual; the marks update live. Skin that only shows between the mesh's vertices is looked for once you pause, and the panel says "measuring..." until that is done.
 
+| The panel says | Meaning |
+| --- | --- |
+| skin shows in 3 places | Skin comes through in that many spots. **Up to** is how deep the mesh lies under the skin there. |
+| 2 places out of sight | The same, but nobody can see it as the model stands now: between thighs that touch, in a cleft or under another visible mesh. Marked faintly. |
+| 40 vertices inside the body | Vertices of the mesh that are inside, seen or not. |
+| no skin shows | Something is inside, but none of it can be seen. |
+| clear | Nothing is inside, and no skin comes through. |
+
+- **Places out of sight can come out in a pose:** legs that touch at rest part when walking. Check them posed.
 - **No marks while posing:** select the clothing, then the armature, then enter Pose Mode.
 - **Clipping hidden under outer layers:** turn on **In Front**.
 
