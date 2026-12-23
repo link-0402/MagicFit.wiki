@@ -1,6 +1,6 @@
 # Normals and Normal Maps
 
-Fix shading problems: dark spots and pinches ([normals](Glossary#normals)), and hard lines along UV seams (normal maps). Both are on **Mesh Repair** > **Normals**.
+Fix shading problems on **Mesh Repair → Normals**: dark spots and pinches come from the mesh's [normals](Glossary#normals), hard lines along UV seams often from the normal map.
 
 ## Smooth Normals
 
@@ -8,29 +8,35 @@ Gives clean, even shading that ignores UV seams and part borders.
 
 ![The Smooth Normals panel](images/normals-and-normal-maps/smooth-normals.png)
 
-1. Select the meshes in Object Mode.
-2. Click **Smooth Normals**.
+1. In Object Mode, select all parts that touch each other, so no line shows between them.
+2. Click **Smooth Normals** (with meshes selected, **Smooth N Objects**).
 
-| Setting | What it does |
-| --- | --- |
-| **Smooth Angle** | Faces below this angle shade as one. |
-| **Blur** | Extra passes to soften lumpy surfaces. |
-| **Fix Flipped Faces** | Flips tiny stray backwards patches. |
+Hard edges and custom normals are replaced: **don't use it on hair or hand-edited normals.**
 
-Don't use it on hair or hand-edited normals.
+| Setting | Default | What it does |
+| --- | --- | --- |
+| **Smooth Angle** | 80° | Faces that meet more sharply than this keep a hard edge. |
+| **Blur** | 1 | Extra passes to soften lumpy surfaces. High values also soften real wrinkles. |
+| **Fix Flipped Faces** | off | Turns tiny groups of faces that point the wrong way (holes in game). |
+
+Lines remain? Run **Check** below; it's likely the texture.
 
 ## Normal Map Seams
 
-Finds DirectX-style normal maps (green points down), which cause hard lines along UV seams. Blender and FFXIV need green up.
+Hard lines along UV seams often come from a normal map made for another engine, with its green channel upside down (DirectX style). This finds and fixes such maps.
 
 ![The Normal Map Seams panel](images/normals-and-normal-maps/normal-map-seams.png)
 
-1. Select the meshes and click **Check**.
-2. If a map says green points down, click **Fix** (makes a `<name>_green_up` copy).
-3. Fix the game texture too: pick the mod's `.tex` under **From File** and click **Fix**, or flip green in Penumbra's Advanced Editing.
+1. In Object Mode, select all meshes that use the map and click **Check**.
+2. If a map says green points down, click **Fix**. The materials then use a corrected copy, saved as `<name>_green_up.png` next to the original.
+3. Fix the game's texture too: pick the mod's `.tex` under **From File**, with the right mesh and material active, and click **Fix**. It saves `<name>_green_up.tex` next to it; put that in your mod in place of the original.
 
-After fixing, leave Transfer Texture's **Green Points Down** off ([UVs and Textures](UVs-and-Textures)).
+- **From File** replaces the check of the materials' own maps. Clear the field to check those again.
+- A map packed into the .blend has no file to sit next to: its corrected copy is packed too.
+- The fixed `.tex` is uncompressed. Penumbra can compress it.
+- After fixing, leave **Green Points Down** off in [Transfer Texture](UVs-and-Textures#transfer-texture).
 
-- **Lines remain after Smooth Normals** → run **Check**; it's likely the texture.
-- **"No UV seams to compare"** → use **From File**, or press **F9** after **Fix** and turn on **Also Unclear Ones**.
-- **No normal maps found** → the material needs an Image Texture feeding a Tangent Space Normal Map node, or use **From File**.
+### If it doesn't work
+
+- **"no UV seams to compare"**, **"too few UV seams to tell"** or **"can't tell, both ways fit alike"** → select more meshes that use the map. If other maps from the same source point down, click **Fix**, press **F9** and turn on **Also Unclear Ones**.
+- **"No normal maps found"** → the material needs an Image Texture node feeding a Normal Map node set to Tangent Space. Or pick the texture under **From File**.

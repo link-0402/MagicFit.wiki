@@ -1,36 +1,49 @@
 # Rebuild Mesh
 
-Replaces a messy decimated or ported mesh with a clean one of even triangles, keeping borders, seams and thin straps.
+**Rebuild Mesh** replaces a messy or too dense mesh with a clean one that keeps its borders, creases, seams and every small part. It only works on Windows.
 
-![Before and after](images/before-after.jpg)
+![A piece of cloth with messy triangles, rebuilt and decimated to half of them](images/before-after.jpg)
 
 ![The Mesh Rebuild sub-tab](images/rebuild-mesh/panel.png)
 
-1. In Object Mode, select every outfit part that touches another (so shared edges stay lined up).
-2. Open **Mesh Repair** > **Mesh Rebuild**. Optional: click **Analyze** to list problems.
-3. Click **Rebuild**. It runs in the background; **Esc** cancels.
+1. In Object Mode, select every part of the outfit that touches another, so shared edges stay lined up.
+2. Open **Mesh Repair → Mesh Rebuild**. To see what's wrong with the meshes first, click **Analyze**.
+3. Pick a **Method**: **Rebuild** for messy meshes, **Decimate** for clean ones that are only too dense.
+4. Set **Triangles**: how many the new mesh gets, compared to the original. The panel shows the numbers.
+5. Click **Rebuild** (or **Decimate**) and wait: Blender shows the progress in the status bar. **Esc** cancels.
+6. Not happy? Click **Restore Original** first, then try other settings. Otherwise you'd rebuild the rebuilt mesh.
 
-Names, modifiers, weights, UVs, shape keys and materials carry over. **Restore Original** swaps the old mesh back; **Discard Original** deletes it. The report also says about how many vertices the game model will get, and warns above the game's limit of 65,535 per mesh. **Reset to Defaults** puts the Rebuild Mesh settings back.
+- **Carried over:** names, modifiers, weights, UVs, shape keys, vertex colors and materials.
+- **Not carried over:** quads (the new mesh is all triangles), marked seams, sharp marks and creases, and drivers on shape keys. Hard shading does stay.
+- **The kept original** stays in the .blend and makes it bigger, until you click **Discard Original** under **Advanced**.
+- **The report** says about how many vertices the game model will get. The game's limit is 65,535 per mesh.
 
-| Setting | What it does |
-| --- | --- |
-| **Density** | How fine the new mesh is before it adds detail. 1.0 is about the original triangle count. Default 0.5. |
-| **Normal Tolerance** | Adds smaller triangles where the new surface faces a different way than the original (folds, creases). Lower keeps sharper folds but adds triangles. Default 20°. |
-| **Remove Hidden Layers** | Deletes unseen under-layers. Off for lace or see-through fabric. |
-| **Preserve: Sharp Edges** | Keeps hard creases as edges, for hard-surface models. Off for cloth: the folded rims of thin closed cloth (bras, straps) are kept anyway. |
-| **Afterwards: Smooth Normals** | Runs [Smooth Normals](Normals-and-Normal-Maps). **Auto** (default) runs it only on meshes whose normals are broken and keeps the original shading on the rest. **On** always runs it. **Off** for hair or hand-edited normals. |
-| **Afterwards: Rebuild UVs** | Runs [Rebuild UVs](UVs-and-Textures). Off keeps the old layout. |
-| **Output: Keep Original** | Keeps the old mesh so you can restore it. |
-| **Cleanup: Merge Distance** | Points closer count as one; also used by the [Index Map Generator](Index-Map-Generator). |
+| Setting | Default | What it does |
+| --- | --- | --- |
+| **Method** | Rebuild | **Rebuild** makes new, evenly shaped triangles. **Decimate** only removes some and stays closer to the original. Unlike Blender's Decimate modifier, it keeps the shading and seams. |
+| **Triangles** | 50% | Triangles of the new mesh, compared to the original. Lower smooths out fine detail, but no part gets lost. Above 100% adds some (Rebuild only). |
+| **Smooth Normals** | Auto | Runs [Smooth Normals](Normals-and-Normal-Maps) afterward. **Auto** only does it for meshes whose normals are broken. Pick **Off** for hair or hand-edited normals. |
+| **Rebuild UVs** | off | Also makes [new UVs](UVs-and-Textures). |
 
-![Under-layer kept vs. Remove Hidden Layers](images/hidden-layers.jpg)
+The gear buttons open the settings of those two.
+
+| Setting (Advanced) | Default | What it does |
+| --- | --- | --- |
+| **UV Seams**, **Color Seams** | on | Keeps the borders of UV islands and vertex colors as edges. |
+| **Original Mesh** | on | Keeps the old mesh for **Restore Original**. |
+| **Hidden Layers** | off | Deletes under-layers nobody sees. Leave it off for lace and see-through fabric. |
+| **Fragments** | 3 | Deletes loose debris of at most this many triangles and hardly any area. |
+| **Merge Distance** | 0.00001 m (0.01 mm) | Points closer than this count as one. The tools on **Normals** and **UV** use it too. |
+| **Max Weights** | 0 | The most bones a point can follow; FFXIV allows 8. 0 keeps the original's number. |
+
+![Under-layer kept vs. Hidden Layers removed](images/hidden-layers.jpg)
 
 ## If it doesn't work
 
-- **Under-layer edges show through in Edit Mode** → turn on **Remove Hidden Layers**.
-- **Holes in lace after removing layers** → turn **Remove Hidden Layers** off.
-- **Want the old mesh back** → **Restore Original** (needs **Keep Original**).
-- **Folds look jagged** → lower **Normal Tolerance** (10° or less).
-- **"over the game's limit of 65,535 per mesh"** → lower **Density**, or split the mesh.
-- **Studs, rhinestones or chain links keep most of their triangles** → tiny parts can't lose many without changing shape. Use Blender's **Decimate** modifier on those pieces.
-- **Old settings in a saved file** → click **Reset to Defaults**.
+- **Restore Original is gray** → select the rebuilt mesh in Object Mode. It only works if **Original Mesh** was on when you rebuilt it.
+- **Folds or small parts look coarse, or studs turn pointed** → raise **Triangles**, or do those pieces on their own with a higher number.
+- **"More triangles than asked for"** → fewer would have changed the shape too much. Keep the result.
+- **"... of the surface is a hidden under-layer"** → click **Restore Original**, turn on **Hidden Layers** and rebuild, unless the fabric is see-through.
+- **"... over the game's limit of 65,535 per mesh"** → lower **Triangles**, or split the mesh.
+- **"Decimate takes nothing away at 100% or more"** → set **Triangles** below 100%.
+- **"... is entirely hidden or debris, left unchanged"** → turn **Hidden Layers** off or lower **Fragments**.
