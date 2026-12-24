@@ -14,6 +14,8 @@ It reads the game's faces from your own FFXIV install. It never changes the game
 6. Click through the **Test Poses**, above all **Shut Eyes** and **Talk**. Click **Rest** when you're done.
 7. Touch up with **Paint Face Weights**.
 
+If something ends up clearly worse than it was, a warning names it and the test pose to look at.
+
 - **Detect** goes by a name like `c0801f0002` on a mesh or material. Without one it goes by the shape: the race is then usually right, the face number often isn't.
 - **Keep the game's UV layout:** the face is matched to the game's through its UVs, which works best around the mouth. Any UV map on the mesh will do. A face with other UVs is matched by its shape. The same goes for a separate mesh lining the mouth.
 - **Joined meshes work too:** eyes, lashes or teeth joined into the face mesh are recognized as long as they kept their own materials. Hair or a body joined into it keeps its weights.
@@ -60,6 +62,8 @@ Fix one thing and leave the rest alone. With meshes listed, they work on the lis
 - **Eyeballs poke through shut lids** → set the **Eyeballs** mesh and click **Face Weights** again.
 - **"The left eyeball comes through the skin around the eye when it looks aside"** → move the eyeballs back by the amount it gives, then click **Face Weights** again.
 - **"The face's UVs aren't laid out like the game's, so it was matched by its shape"** → look at the **Talk** and **Shut Eyes** test poses and touch up with the brush. If you have a version of the face with the game's UVs, add them as another UV map and click **Face Weights** again.
+- **"'...' tears more than before in the ... test pose"** → look at that **Test Pose**. If it was better before, undo with **Ctrl+Z**. Otherwise touch it up with the brush.
+- **"The left eyeball shows past the shut lids from below more than before"** → look at the **Shut Eyes** test pose from there. Undo with **Ctrl+Z**, or touch up the lids with the brush.
 - **"No gap between the lips was found"** → look at the **Talk** test pose and touch up the mouth with the brush.
 - **"'...' is selected but not under Meshes, so not weighted"** → add it under **Meshes** if it's part of the face. Otherwise ignore this.
 - **"Left out '...': weighted to bones the face doesn't use"** → fine for hair and body meshes. A face part goes under **Lashes** or **Mouth**, or needs its old weights removed.
